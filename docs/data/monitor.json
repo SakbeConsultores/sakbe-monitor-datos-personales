@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T22:06:48.449359+00:00",
-  "total_items": 88,
+  "generated_at": "2026-11-29T01:57:58.773866+00:00",
+  "total_items": 86,
   "regions": [
     "LatAm",
     "Europa"
@@ -1104,30 +1104,6 @@
       "url": "https://www.cnil.fr/fr/salon-maires-collectivites-2026",
       "published": "2026-11-10",
       "summary": "Du 24 au 26 novembre 2026, la CNIL sera présente au Salon des maires et des collectivités locales pour échanger avec les élus et agents territoriaux et répondre à leurs questions.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4130e1df-2fda-81cc-87b6-cf85cc41f2a2",
-      "title": "Nytt lektionsmaterial ska göra elever säkrare på nätet",
-      "url": "https://www.imy.se/nyheter/nytt-lektionsmaterial-ska-gora-elever-sakrare-pa-natet/",
-      "published": "2026-11-09",
-      "summary": "Integritetsskyddsmyndigheten (IMY) har tagit fram ”Ditt liv på nätet”, ett kostnadsfritt lektionsmaterial om personuppgifter och dataskydd för elever i årskurs 4–7.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4130e1df-2fda-8195-bed6-c595139e46ec",
-      "title": "Cybersécurité des collectivités territoriales : la CNIL prononce dix sanctions",
-      "url": "https://www.cnil.fr/fr/sanctions-cybersecurite-collectivites-territoriales",
-      "published": "2026-11-09",
-      "summary": "En novembre 2026, la CNIL a prononcé dix sanctions simplifiées à l’encontre de collectivités territoriales et d’un établissement public, pour des manquements relatifs à la cybersécurité.",
       "regulator": "CNIL",
       "region": "Europa",
       "country": "FR",
