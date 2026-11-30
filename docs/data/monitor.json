@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T22:07:38.639279+00:00",
-  "total_items": 86,
+  "generated_at": "2026-11-30T02:37:29.764224+00:00",
+  "total_items": 82,
   "regions": [
     "LatAm",
     "Europa"
@@ -1061,54 +1061,6 @@
       "country": "HR",
       "type": "Noticias",
       "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4140e1df-2fda-814b-b277-cda1051f24bd",
-      "title": "Experti ÚOOÚ vystoupili na Právnické fakultě Univerzity Palackého v Olomouci",
-      "url": "https://uoou.gov.cz/novinky/vse/experti-uoou-vystoupili-na-pravnicke-fakulte-univerzity-palackeho-v-olomouci",
-      "published": "2026-11-10",
-      "summary": "Pracovníci Úřadu pro ochranu osobních údajů doc. JUDr. Jiří Šouša, Ph.D. a Mgr. Jiří Kodym vystoupili dne 3. listopadu 2026 jako hosté s přednáškou Vybrané klíčové otázky a aktuální problémy ochrany osobních údajů z pohledu dozorového úřadu, určenou studentům bakalářských, magisterských a doktorských programů Právnické fakulty Univerzity Palackého v Olomouci.",
-      "regulator": "ÚOOÚ (CZ)",
-      "region": "Europa",
-      "country": "CZ",
-      "type": "Noticias",
-      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
-    },
-    {
-      "id": "4140e1df-2fda-810f-8aad-ef6401b726c1",
-      "title": "Ny rapport: IMY vägleder om platsbaserad direktkommunikation till mobiltelefoner",
-      "url": "https://www.imy.se/nyheter/ny-rapport-imy-vagleder-om-platsbaserad-direktkommunikation-till-mobiltelefoner/",
-      "published": "2026-11-10",
-      "summary": "Integritetsskyddsmyndigheten (IMY) har tillsammans med startupbolaget FastrMobi rett ut vad som gäller för platsbaserad direktkommunikation till mobiltelefoner. Projektet har fokuserat på gränsdragning mellan regelverk, ansvarsfördelning och integritetsfrämjande teknik.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4140e1df-2fda-81f2-9c35-c430e35e5d16",
-      "title": "EDPB lanserar information om dataskydd anpassad för barn och unga",
-      "url": "https://www.imy.se/nyheter/edpb-lanserar-information-om-dataskydd-anpassad-for-barn-och-unga/",
-      "published": "2026-11-10",
-      "summary": "Europeiska Dataskyddsstyrelsen, EDPB, lanserar nu en hubb med information riktad till barn och unga om hur de kan skydda sina personuppgifter bättre på nätet.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4140e1df-2fda-810f-a21b-d2e97981fd8e",
-      "title": "La CNIL sera présente au Salon des maires et des collectivités locales 2026",
-      "url": "https://www.cnil.fr/fr/salon-maires-collectivites-2026",
-      "published": "2026-11-10",
-      "summary": "Du 24 au 26 novembre 2026, la CNIL sera présente au Salon des maires et des collectivités locales pour échanger avec les élus et agents territoriaux et répondre à leurs questions.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
     },
     {
       "id": "41b0e1df-2fda-819b-870e-d178427c01ec",
