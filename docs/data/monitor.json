@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:37:29.764224+00:00",
+  "generated_at": "2026-12-01T05:43:39.357560+00:00",
   "total_items": 82,
   "regions": [
     "LatAm",
@@ -330,6 +330,54 @@
     }
   ],
   "items": [
+    {
+      "id": "4290e1df-2fda-81ee-a70e-fbf28ead56bc",
+      "title": "Úřad opět varuje před zálohovými fakturami",
+      "url": "https://uoou.gov.cz/novinky/vse/urad-opet-varuje-pred-zalohovymi-fakturami",
+      "published": "2026-11-30",
+      "summary": "Úřad pro ochranu osobních údajů řešil v roce 2026 opakované rozesílání e-mailových zpráv obsahující zálohové faktury na služby týkající se reklamy, marketingu a internetových prezentací, které si však příjemce nikdy neobjednal.",
+      "regulator": "ÚOOÚ (CZ)",
+      "region": "Europa",
+      "country": "CZ",
+      "type": "Noticias",
+      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
+    },
+    {
+      "id": "4290e1df-2fda-8185-9520-d675f74326bb",
+      "title": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
+      "published": "2026-11-30",
+      "summary": "Chatbots worden steeds vaker ingezet om klanten en burgers te helpen, maar de kwaliteit schiet vaak tekort. De Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) publiceren daarom een eerste versie van een leidraad voor verantwoorde en effectieve inzet van chatbots voor klantcontact . Daarin staat centraal dat een chatbot mensen daadwerkelijk moet helpen en geen obstakel mag zijn.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4290e1df-2fda-813a-a7d9-d1b90a914c60",
+      "title": "Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave – 8.12.2026.",
+      "url": "https://azop.hr/edukacija-o-osnovama-gdpr-a-u-suradnji-s-drzavnom-skolom-javne-uprave-8-12-2026/",
+      "published": "2026-11-30",
+      "summary": "Agencija za zaštitu osobnih podataka u utorak, 8.12.2026. organizira online edukaciju u suradnji s Državnom školom za javnu upravu (DŠJU) o osnovama GDPR-a za tijela javne vlasti pod nazivom: “Zaštita osobnih podataka – GDPR“. Većina upita voditelja obrade i dalje dolazi iz javnog sektora, koji najčešće traže mišljenja u vezi određivanja odgovarajuće pravne osnove za [&#8230;] Objava Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave &#8211; 8.12.2026. pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
+    {
+      "id": "4290e1df-2fda-815a-9b81-fc3b5bcbf696",
+      "title": "AZOP održao predavanja o zaštiti osobnih podataka i digitalizaciji ukrajinskoj delegaciji",
+      "url": "https://azop.hr/azop-odrzao-predavanja-ukrajinskoj-delegaciji-o-zastiti-osobnih-podataka-i-digitalizaciji/",
+      "published": "2026-11-30",
+      "summary": "Predstavnici Agencije za zaštitu osobnih podataka u prostorijama Ministarstva vanjskih i europskih poslova, u petak 27. studenoga 2026., održali su predavanja za ukrajinske službenike Tajništva ukrajinskog parlamentarnog povjerenika za ljudska prava, u okviru njihova studijskog posjeta Zagrebu. Tijekom posljednjeg dana službenog programa ukrajinskoj delegaciji uvodno se obratio ravnatelj Agencije i potpredsjednik EDPB-a Zdravko Vukić koji [&#8230;] Objava AZOP održao predavanja o zaštiti osobnih podataka i digitalizaciji ukrajinskoj delegaciji pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
     {
       "id": "4250e1df-2fda-818e-821b-db1e9e68b7ca",
       "title": "EDPS states that EU-Interpol cooperation requires effective safeguards",
@@ -1013,54 +1061,6 @@
       "country": "ES",
       "type": "Noticias",
       "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4220e1df-2fda-81be-be1d-e7c461e15dc7",
-      "title": "EDPB adopts statement on review of the Republic of Korea adequacy, processor BCR recommendations, and selects topic for 2027 coordinated enforcement action",
-      "url": "https://www.edpb.europa.eu/news/edpb-adopts-statement-on-review-of-the-republic-of-korea-adequacy-processor-bcr_en",
-      "published": "2026-11-11",
-      "summary": "Brussels, 11 November – During its latest plenary, the EDPB has adopted a statement on the first review of the functioning of the adequacy decision of the Republic of Korea and the final version of the recommendations on the application for approval and on the elements and principles to be found in Processor Binding Corporate Rules (BCR-P) . In addition, the Board selected the topic for its sixth coordinated enforcement action (CEF). The EDPB statement on the first review of the Republic of Korea adequacy decision focuses mainly on the assessment of amendments to the Korean data protection legal framework, both on the commercial aspects and concerning access and use of personal data by Korean public authorities*. “The mutual recognition of equivalent data protection standards between the EU and the Republic of Korea in 2025 represented a major step confirming the growing alignment between both regulatory frameworks. We welcome amendments in the Korean data protection legislation that have increased the level of protection of individuals and facilitated the processing of data by controllers while maintaining a level of protection essentially equivalent to that of the GDPR.\" EDPB Chair, Anu Talus For example, the Personal Information Protection Act (PIPA) was amended to introduce a new general right to withdraw consent, a right to request the suspension of processing of personal data, as well as a right to refuse an automated decision (incl. by AI systems) or request an explanation if the decision significantly impacts the data subjects’ rights or obligations. Furthermore, regarding onward transfers, the EDPB welcomes the changes to the PIPA on the legal regime applicable to international transfers of personal data. The changes clarify the need for cross-border transfers of personal information to rely on specific transfer tools (Art. 28-8 PIPA), offering therefore alternative solutions to consent. The EDPB also welcomes the strengthening of enforcement and sanctions ",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4150e1df-2fda-8123-9e06-d976707c8f02",
-      "title": "AP: Vooruitgang Belastingdienst gaat langzaam",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-vooruitgang-belastingdienst-gaat-langzaam",
-      "published": "2026-11-11",
-      "summary": "De Belastingdienst houdt zich op veel belangrijke terreinen nog niet aan de privacywetgeving. De verbetering gaat ook te langzaam. Tegelijkertijd werpt het geïntensiveerde toezicht van de Autoriteit Persoonsgegevens (AP) vruchten af: de Belastingdienst is zichtbaar bezig de problemen op te lossen. Dat blijkt uit de eerste editie van de 'Staat van de gegevensbescherming bij de Belastingdienst', die de AP vandaag publiceert.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "4150e1df-2fda-8182-9483-da822ec43f71",
-      "title": "La Agencia Española de Protección de Datos ante la difusión en TikTok de contenidos de abuso sexual infantil",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-ante-la-difusion-tiktok-abuso-sexual-infantil",
-      "published": "2026-11-11",
-      "summary": "La Agencia Española de Protección de Datos ante la difusión en TikTok de contenidos de abuso sexual infantil AEPD Mié, 11/11/2026",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4150e1df-2fda-8185-beaf-de58dfcd6bf6",
-      "title": "EDPB odabrao temu koordiniranog provedbenog djelovanja za 2027. godinu",
-      "url": "https://azop.hr/edpb-odabrao-temu-koordiniranog-provedbenog-djelovanja-za-2027-godinu/",
-      "published": "2026-11-11",
-      "summary": "Bruxelles, 11. studenoga – Europski odbor za zaštitu podataka (EDPB) na posljednjoj je plenarnoj sjednici donio izjavu o prvom preispitivanju funkcioniranja odluke o primjerenosti za Republiku Koreju te konačnu verziju preporuka o zahtjevu za odobrenje te elementima i načelima koje trebaju sadržavati obvezujuća korporativna pravila za izvršitelje obrade (BCR-P). Odbor je ujedno odabrao temu svojeg [&#8230;] Objava EDPB odabrao temu koordiniranog provedbenog djelovanja za 2027. godinu pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
-      "regulator": "AZOP",
-      "region": "Europa",
-      "country": "HR",
-      "type": "Noticias",
-      "feed_url": "https://azop.hr/feed/"
     },
     {
       "id": "41b0e1df-2fda-819b-870e-d178427c01ec",
