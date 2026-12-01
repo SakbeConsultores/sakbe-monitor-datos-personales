@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T05:43:39.357560+00:00",
-  "total_items": 82,
+  "generated_at": "2026-12-01T09:52:31.286528+00:00",
+  "total_items": 83,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4290e1df-2fda-8113-a329-d9b3a56be2e0",
+      "title": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa",
+      "published": "2026-11-30",
+      "summary": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas AEPD Lun, 30/11/2026 El documento está dirigido a centros, docentes, alumnado, familias y Administraciones educativas Resuelve de forma clara las dudas más habituales del día a día escolar e incorpora novedades referentes a la inteligencia artificial, las plataformas educativas digitales, los datos biométricos o las grabaciones en el entorno escolar La guía ha incorporado las aportaciones realizadas por los delegados de protección de datos del ámbito educativo y entidades representativas del sector",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
     {
       "id": "4290e1df-2fda-81ee-a70e-fbf28ead56bc",
       "title": "Úřad opět varuje před zálohovými fakturami",
