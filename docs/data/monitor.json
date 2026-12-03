@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T16:43:20.865507+00:00",
-  "total_items": 79,
+  "generated_at": "2026-12-03T17:12:43.486809+00:00",
+  "total_items": 82,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,66 @@
     }
   ],
   "items": [
+    {
+      "id": "42b0e1df-2fda-81c6-a1e8-fe23b783a28e",
+      "title": "Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet",
+      "url": "https://www.imy.se/nyheter/nytt-pa-imy-play-webbinarium-om-sociala-medier-och-gdpr-i-lss-verksamhet/",
+      "published": "2026-12-03",
+      "summary": "Fredagen den 27 november sände IMY ett webbinarium om de krav som GDPR ställer på LSS-verksamheter vid publicering av bilder och filmer på sociala medier. Nu finns webbinariet tillgängligt på IMY Play.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "42b0e1df-2fda-81a5-82dd-fa947af4a28a",
+      "title": "IMY granskar kamerabevakning med ljudupptagning inom frisör, tatuering och hotell",
+      "url": "https://www.imy.se/nyheter/imy-granskar-kamerabevakning-med-ljudupptagning-inom-frisor-tatuering-och-hotell/",
+      "published": "2026-12-03",
+      "summary": "Integritetsskyddsmyndigheten (IMY) inleder tre granskningar med fokus på kamerabevakning med ljudupptagning. Granskningarna gäller bevakning där både anställda och kunder kan vara berörda i tre olika verksamheter inom frisör, tatuering och hotell.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "42b0e1df-2fda-8101-a7ee-fac632a8d0f7",
+      "title": "Blog: ‘Van gluurbril naar hulpbril’",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril",
+      "published": "2026-12-03",
+      "summary": "Artificiële intelligentie (AI) biedt geweldige kansen. Maar op dit moment valt vooral op dat AI massasurveillance enorm versnelt, met de AI-camerabril als prangend voorbeeld. Onveilige producten zouden niet op de markt moeten zijn. Dat schrijft Sven Stevenson, AI-directeur bij de Autoriteit Persoonsgegevens (AP), in zijn eerste blog. De AP heeft nu niet het instrumentarium om zelf snel in te grijpen. Met strenge eisen voor dit soort producten in onder meer de AI-verordening kunnen de AP en andere toezichthouders dat wel.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "42b0e1df-2fda-8184-8fbd-f24db4530711",
+      "title": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones",
+      "published": "2026-12-03",
+      "summary": "La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones AEPD Jue, 03/12/2026 La finalidad es que empresas, administraciones públicas y profesionales dispongan de recomendaciones que permitan anticipar los riesgos y asegurar la protección de datos de las personas La guía actualiza el análisis de la necesidad, que exige comprobar si existe una alternativa menos intrusiva e igual de eficaz En el ámbito laboral, la guía precisa que solo cabe recurrir al consentimiento cuando la elección de la persona trabajadora es libre y existe una alternativa no biométrica real, sin cargas ni penalizaciones La guía incorpora las aportaciones de administraciones públicas, organizaciones empresariales y sindicales y asociaciones profesionales, en el marco del principio AEPD abierta recogido en el Plan estratégico 2025-2030 Acceso a la Guía sobre tratamientos de datos biométricos en sistemas de control de acceso físico",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
+    {
+      "id": "42b0e1df-2fda-81cf-9175-f81ad95ad766",
+      "title": "Radionica o zaštiti podataka za međunarodne organizacije u Strasbourgu: predstavnica AZOP-a o zaštiti pojedinaca u doba umjetne inteligencije",
+      "url": "https://azop.hr/radionica-o-zastiti-podataka-za-medunarodne-organizacija-u-strasbourgu-predstavnica-azop-a-o-zastiti-pojedinaca-u-doba-umjetne-inteligencije/",
+      "published": "2026-12-03",
+      "summary": "U organizaciji Europskog nadzornika za zaštitu podataka (EDPS) i Vijeća Europe u Strasbourgu je od 1. do 2. prosinca 2026. održana radionica o zaštiti podataka za međunarodne organizacije, na kojoj je sudjelovala Anamarija Mladinić, prva potpredsjednica Odbora Konvencije 108 Vijeća Europe i načelnica Sektora za EU, međunarodnu suradnju i pravne poslove AZOP-a. Radionicu, koja je [&#8230;] Objava Radionica o zaštiti podataka za međunarodne organizacije u Strasbourgu: predstavnica AZOP-a o zaštiti pojedinaca u doba umjetne inteligencije pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
     {
       "id": "42a0e1df-2fda-8164-bf60-f31cbc73efa3",
       "title": "Konferenza MITA 2026: Data Sovereignty and Public Administration",
@@ -991,40 +1051,16 @@
       "feed_url": "https://antai.gob.pa/feed/"
     },
     {
-      "id": "4220e1df-2fda-817e-b0b7-cd908ebf1e79",
-      "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
-      "url": "https://www.edpb.europa.eu/news/edpb-supports-use-of-other-models-of-contractual-clauses-for-onward-transfers-of-personal-data_en",
-      "published": "2026-11-13",
-      "summary": "Brussels 13 November – At its latest plenary, the EDPB adopted a statement on the use of other models of contractual clauses for onward transfers of personal data * . The statement welcomes recent updates made by the European Commission on its FAQs on the EU Standard Contractual Clauses (SCCs) **, recognising that the Model Contractual Clauses (MCCs) developed by the Council of Europe (CoE MCC) and the ones developed by the Ibero-American Data Protection Network (RIPD MCC) may also be used for onward transfers of personal data received under the EU SCCs. Result of a joint work The EDPB and the Commission cooperated closely on this matter. The Board welcomes the Commission’s recognition of these additional instruments to onward transfer personal data received under the EU SCCs. This means that, under the conditions explained in the Commission’s FAQs, an appropriate level of protection of individuals as guaranteed by the European data protection law may be provided when data is onward transferred on the basis of these sets of clauses. In addition, the EDPB statement provides practical guidance to organisations seeking to rely on these MCCs, subject to the conditions set out in the Commission’s FAQs. Note to editors: * Model contractual clauses are contractual clauses developed by organisations and third countries. This news item refers to the Model Contractual Clauses developed by the Council of Europe (CoE MCC) and the ones by the Ibero-American Data Protection Network (RIPD MCC). ** Standard contractual clauses are standardised and pre-approved model data protection clauses that are used to ensure appropriate data protection safeguards for transfers of personal data to third countries.",
-      "regulator": "EDPB",
+      "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
+      "title": "Comunicat_Presa_03_12_2026",
+      "url": "https://www.dataprotection.ro:443/?page=Comunicat_Presa_03_12_2026&lang=ro",
+      "published": "",
+      "summary": "Sanc t iune pentru incalcarea RGPD",
+      "regulator": "ANSPDCP",
       "region": "Europa",
-      "country": "UE",
+      "country": "RO",
       "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "41b0e1df-2fda-81ff-8cbc-d0a9404bda3c",
-      "title": "COMUNICADO",
-      "url": "https://antai.gob.pa/comunicado-13-11-2026/",
-      "published": "2026-11-13",
-      "summary": "Tiempo de lectura: &#60; 1 minuto Panamá, 13 de noviembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) aclara a la opinión pública que las 57 sanciones impuestas desde el inicio de esta administración a 57 servidores públicos de la UNACHI fueron resultado de investigaciones administrativas por faltas al Código Uniforme de Ética de los Servidores [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
-    },
-    {
-      "id": "41b0e1df-2fda-8108-b2d0-ec5cb6a80562",
-      "title": "ANTAI capacita a servidores públicos del ITSE sobre el Monitoreo de Transparencia",
-      "url": "https://antai.gob.pa/antai-capacita-a-servidores-publicos-del-itse-sobre-el-monitoreo-de-transparencia/",
-      "published": "2026-11-13",
-      "summary": "Tiempo de lectura: 3 minutos Panamá, 13 de noviembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), a través de la Dirección de Transparencia y Acceso a la Información, capacitó a servidores públicos de distintas oficinas y direcciones del Instituto Técnico Superior Especializado (ITSE), responsables de gestionar y publicar la información institucional. La jornada tuvo [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
+      "feed_url": "https://www.dataprotection.ro/feed"
     },
     {
       "id": "41b0e1df-2fda-819b-870e-d178427c01ec",
