@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T10:36:47.711227+00:00",
-  "total_items": 82,
+  "generated_at": "2026-12-04T22:27:02.590487+00:00",
+  "total_items": 85,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,42 @@
     }
   ],
   "items": [
+    {
+      "id": "42c0e1df-2fda-8149-85c3-d5db988a0d25",
+      "title": "AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker",
+      "published": "2026-12-04",
+      "summary": "Mensen weten lang niet altijd dat zij recht hebben op bepaalde toeslagen. Dienst Toeslagen, voorheen onderdeel van de Belastingdienst, wil hen hierop gaan wijzen. Een nieuwe wet moet regelen dat dit mag. De Autoriteit Persoonsgegevens (AP) vindt dit een goede zaak. Na het toetsen van de wet concludeert de AP dat dit na enkele verbeteringen in het wetsvoorstel is toegestaan.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "42c0e1df-2fda-8126-b518-fa68fd438d27",
+      "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
+      "url": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
+      "published": "2026-12-04",
+      "summary": "Plus de 200 professionnels se sont réunis à Poitiers pour la journée RGPD de la CNIL. Cet évènement, ouvert par la présidente de la CNIL, Marie-Laure Denis, a été l’occasion d’échanger sur les enjeux numériques liés à la cybersécurité, à l’intelligence artificielle ou à l’éducation, mais aussi sur l’évolution du rôle des DPO.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "42c0e1df-2fda-8185-8414-e0081ac0749e",
+      "title": "Javni natječaj na neodređeno vrijeme za višeg savjetnika u Samostalnoj službi za opće poslove – rok 19.12.2026.",
+      "url": "https://azop.hr/zaposljavamo-rm-9-visi-savjetnik-rok-19-12-2026/",
+      "published": "2026-12-04",
+      "summary": "U tijeku je javni natječaja za prijam u državnu službu na neodređeno vrijeme za radno mjesto viši savjetnik u Samostalnoj službi za opće poslove u Agenciji za zaštitu osobnih podataka. Prijave se zaprimaju isključivo putem Centraliziranog sustava za zapošljavanje: https://selekcija.gov.hr/natjecaji/objavljeni-natjecaji/25860-N-26-3411 &#160; JAVNI NATJEČAJ 25860/N/26/3411 za prijam u državnu službu na neodređeno vrijeme &#160; AGENCIJA ZA [&#8230;] Objava Javni natječaj na neodređeno vrijeme za višeg savjetnika u Samostalnoj službi za opće poslove &#8211; rok 19.12.2026. pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
     {
       "id": "42c0e1df-2fda-8169-9217-f4d2966139b5",
       "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
