@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:58:09.560299+00:00",
+  "generated_at": "2026-12-04T10:36:47.711227+00:00",
   "total_items": 82,
   "regions": [
     "LatAm",
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "42c0e1df-2fda-8169-9217-f4d2966139b5",
+      "title": "Ordre du jour de la séance plénière du 3 décembre 2026",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026",
+      "published": "2026-12-03",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 3 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
     {
       "id": "42b0e1df-2fda-81c6-a1e8-fe23b783a28e",
       "title": "Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet",
@@ -1037,18 +1049,6 @@
       "country": "ES",
       "type": "Noticias",
       "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "41b0e1df-2fda-81a4-95be-fd089543f1bf",
-      "title": "ANTAI condena atentado contra el periodista Rolando Rodríguez y reafirma su compromiso con la Libertad de Expresión",
-      "url": "https://antai.gob.pa/antai-condena-atentado-contra-el-periodista-rolando-rodriguez-y-reafirma-su-compromiso-con-la-libertad-de-expresion/",
-      "published": "2026-11-14",
-      "summary": "Tiempo de lectura: &#60; 1 minuto Panamá, 14 de noviembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) condena enérgicamente el atentado contra el periodista Rolando Rodríguez, del diario La Prensa, y expresa su solidaridad con el comunicador, sus familiares, colegas y con todo el gremio periodístico panameño. Desde la ANTAI reiteramos que la libertad de [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
