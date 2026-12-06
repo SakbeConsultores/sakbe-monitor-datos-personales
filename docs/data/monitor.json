@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T22:15:39.997330+00:00",
-  "total_items": 85,
+  "generated_at": "2026-12-06T02:15:22.231367+00:00",
+  "total_items": 82,
   "regions": [
     "LatAm",
     "Europa"
@@ -1049,42 +1049,6 @@
       "country": "PA",
       "type": "Noticias",
       "feed_url": "https://antai.gob.pa/feed/"
-    },
-    {
-      "id": "41a0e1df-2fda-819b-9ca0-cd6f7e917e2b",
-      "title": "Automatiserat beslutsfattande i fokus för EDPB:s kommande samordnade åtgärd",
-      "url": "https://www.imy.se/nyheter/automatiserat-beslutsfattande-i-fokus-for-edpbs-kommande-samordnade-atgard/",
-      "published": "2026-11-16",
-      "summary": "På sitt senaste plenarmöte beslutade den Europeiska dataskyddsstyrelsen, EDPB, att nästa samordnade åtgärd ska handla om automatiserat beslutsfattande vid rekrytering.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "41a0e1df-2fda-8169-9147-cbd659a9f0d4",
-      "title": "EDPB adopts final guidelines on processing personal data based on legitimate interest",
-      "url": "https://idpc.org.mt/news-latest/edpb-adopts-final-guidelines-on-processing-personal-data-based-on-legitimate-interest/",
-      "published": "2026-11-16",
-      "summary": "EDPB adopts final guidelines on processing personal data based on legitimate interest &#160; 16 November 2026 The European Data Protection Board (EDPB) has adopted the final version of its Guidelines 1/2024 on the processing of personal data based on legitimate interest under Article 6(1)(f) of the General Data Protection Regulation (GDPR), following a public consultation. [&#8230;] The post EDPB adopts final guidelines on processing personal data based on legitimate interest appeared first on IDPC .",
-      "regulator": "IDPC",
-      "region": "Europa",
-      "country": "MT",
-      "type": "Noticias",
-      "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "41a0e1df-2fda-81be-848e-f7311edaf632",
-      "title": "La AEPD archiva sus actuaciones sobre TikTok tras la denuncia del Ministerio Fiscal ante el juzgado",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-archiva-sus-actuaciones-sobre-tiktok-tras--ministerio-fiscal",
-      "published": "2026-11-16",
-      "summary": "La AEPD archiva sus actuaciones sobre TikTok tras la denuncia del Ministerio Fiscal ante el juzgado AEPD Lun, 16/11/2026",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
