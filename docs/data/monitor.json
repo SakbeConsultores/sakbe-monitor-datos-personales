@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T22:20:40.151259+00:00",
-  "total_items": 82,
+  "generated_at": "2026-12-07T02:26:27.156504+00:00",
+  "total_items": 77,
   "regions": [
     "LatAm",
     "Europa"
@@ -989,66 +989,6 @@
       "country": "MT",
       "type": "Noticias",
       "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "4220e1df-2fda-81d2-bd72-c2d92f1d89cc",
-      "title": "Irish Data Protection Commission fines MTCH EUR 11 million following Inquiry into Tinder users’ personal data requests",
-      "url": "https://www.edpb.europa.eu/news/irish-data-protection-commission-fines-mtch-eur-11-million-following-inquiry-into-tinder-users_en",
-      "published": "2026-11-17",
-      "summary": "Background information Date of final decision: 13/11/2026 National case Controller: MTCH Technology Services Limited (“MTCH”) Legal References: Article 15 (Right to access by the data subject) Decision: Administrative fine, Compliance order Key words: GDPR enforcement, Technology, Accountability, Data subjects rights, Fines Summary of the Decision Origin of the case The Data Protection Commission (DPC) has today announced its final decision following an Inquiry into MTCH Technology Services Limited (“MTCH”), concerning its Tinder service. This own-volition Inquiry was launched by the DPC in January 2020, in its role as the Lead Supervisory Authority for MTCH. This decision concerns MTCH’s failure to provide Tinder users with a complete copy of their personal data on request, pursuant to Article 15(3) GDPR. In particular, the DPC assessed the operation of a self-service tool on Tinder (known as the Download My Data tool), which enabled users to download their data. Although this tool was presented to users as a way to obtain a copy of their Tinder data, the DPC found that it failed to provide users with all of their personal data. Certain categories of information were omitted without notice to the user, or provided in summary form only. The DPC also found that the personal data provided through the tool did not meet the requirements of the right of access under the GDPR. Key Findings The DPC’s decision found that MTCH infringed Article 15(3) by failing to provide a copy of personal data in circumstances where, MTCH made available an automated tool (known as the Download My Data tool), and described this automated tool as a means to 'request a copy' of personal data without otherwise making clear that the tool did not provide access to certain personal data. Decision The DPC has imposed administrative fines totalling EUR 11 million and has ordered MTCH to bring its processing into compliance within 3 months. For further information: Data Protection Commission fines M",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "41b0e1df-2fda-81ad-8eb2-ecf66c1114e8",
-      "title": "Anmäl intresse till innovationssandlådan senast måndag 23/11",
-      "url": "https://www.imy.se/nyheter/anmal-intresse-till-innovationssandladan-senast-mandag-2311/",
-      "published": "2026-11-17",
-      "summary": "Ska ni behandla personuppgifter i nytt projekt? I IMY:s innovationssandlåda för dataskydd får ni fördjupad och kostnadsfri vägledning i GDPR. Sandlådan vänder sig till både privat och offentlig sektor. Intresseanmälan stänger måndag 23 november. Välkommen med er intresseanmälan!",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "41b0e1df-2fda-81e2-b82f-f7b19b458189",
-      "title": "EDPS supports EU KIDS Act aims and calls for safety by design for all users",
-      "url": "https://idpc.org.mt/news-latest/edps-supports-eu-kids-act-aims-and-calls-for-safety-by-design-for-all-users/",
-      "published": "2026-11-17",
-      "summary": "EDPS supports EU KIDS Act aims and calls for safety by design for all users &#160; 17 November 2026 On 17 September 2026, the European Commission presented its&#160;proposal for the EU KIDS Act (‘EU Keeping Internet Digital Spaces Accountable and Trustworthy’). In its Opinion published on 12 November, the European Data Protection Supervisor (EDPS)&#160;strongly welcomes [&#8230;] The post EDPS supports EU KIDS Act aims and calls for safety by design for all users appeared first on IDPC .",
-      "regulator": "IDPC",
-      "region": "Europa",
-      "country": "MT",
-      "type": "Noticias",
-      "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "41b0e1df-2fda-81b9-9275-ff2e2042ac91",
-      "title": "La CNIL a prononcé 38 nouvelles sanctions en procédure simplifiée depuis juin 2026",
-      "url": "https://www.cnil.fr/fr/38-sanctions-simplifiees",
-      "published": "2026-11-17",
-      "summary": "Cookies, sécurité des données, prospection commerciale, non-coopération&nbsp;: entre juin et octobre 2026, la CNIL a prononcé 38&nbsp;nouvelles sanctions dans le cadre de la procédure simplifiée, dont 23 ont pour origine des plaintes.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "41b0e1df-2fda-8141-aac2-e67935817683",
-      "title": "ANTAI sanciona económicamente a 33 servidores públicos y recomienda la destitución de 11 funcionarios por Nepotismo, Conflicto de Intereses y uso inadecuado del tiempo de trabajo",
-      "url": "https://antai.gob.pa/antai-sanciona-economicamente-a-33-servidores-publicos-y-recomienda-la-destitucion-de-11-funcionarios-por-nepotismo-conflicto-de-intereses-y-uso-inadecuado-del-tiempo-de-trabajo/",
-      "published": "2026-11-17",
-      "summary": "Tiempo de lectura: 4 minutos Panamá, 17 de noviembre de 2026. En estricto cumplimiento del artículo 29 de la Ley No. 33 de 25 de abril de 2013, y en ejercicio de su mandato legal de promover la transparencia, la integridad y la ética en la función pública, la Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) da [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
