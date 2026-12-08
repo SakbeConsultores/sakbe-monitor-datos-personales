@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T02:26:27.156504+00:00",
-  "total_items": 77,
+  "generated_at": "2026-12-08T04:15:31.648729+00:00",
+  "total_items": 70,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4300e1df-2fda-8142-88d7-ff45dd6d3c4f",
+      "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt",
+      "published": "2026-12-07",
+      "summary": "De ontwikkeling en het gebruik van artificiële intelligentie (AI) gaan veel sneller dan verwacht. Dat biedt grote maatschappelijke en economische kansen. Maar niet iedereen is in staat die kansen in gelijke mate te benutten. De samenleving is hier onvoldoende op voorbereid en AI dreigt bestaande maatschappelijke verschillen in hoog tempo te vergroten.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
     {
       "id": "42c0e1df-2fda-8149-85c3-d5db988a0d25",
       "title": "AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker",
@@ -893,102 +905,6 @@
       "country": "ES",
       "type": "Noticias",
       "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4220e1df-2fda-8116-829f-ca7af85ba2ab",
-      "title": "Italian DPA fines Business School EUR 8 000 for unlawful telemarketing and failure to handle data subject request",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-business-school-eur-8-000-for-unlawful-telemarketing-and-failure-to-handle_en",
-      "published": "2026-11-18",
-      "summary": "Background information Date of final decision: 23/09/2026 Controller: Business School S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 17 (Right to erasure (‘right to be forgotten’)), Article 21 (Right to object), Article 31 (Co-operation with the supervisory authority) Decision: Administrative fine, Compliance order Key words: Fines, Marketing, Data subjects rights Summary of the Decision Origin of the case The Italian Data Protection Authority (DPA) received a report from an individual who had received an unsolicited promotional telephone call from Business School, despite having registered the number in Italy's Public Register of Objections. The individual also complained that the company had not adequately responded to a request to exercise their data protection rights. The DPA investigated the promotional call, the handling of the request and the company's cooperation with the Authority. Key Findings The DPA found that Business School had made a promotional call without a valid legal basis, despite the number being registered in the Public Register of Objections. The company attributed the call to an operator's manual dialling error, but this did not remove its responsibility for ensuring lawful processing. The company had also failed to respond adequately and promptly to the individual's request for over seven months and had not fully complied with the Authority's request for information. The DPA established infringements of Articles 5(1)(a), 12(3) and (4), 15, 17, 21 and 31 GDPR, together with Articles 130 and 157 of the Italian Data Protection Code. Decision The Italian DPA imposed an administrative fine of EUR 8 000 on Business School. It also ordered the company to comply with the corrective measure specified in the decision within 30 days of ",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4220e1df-2fda-8111-9fd4-d400c30014cd",
-      "title": "Italian DPA fines radiology centre and IT provider a combined EUR 28 000 for exposing patient health data",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-radiology-centre-and-it-provider-a-combined-eur-28-000-for-exposing-patient_en",
-      "published": "2026-11-18",
-      "summary": "Background information Date of final decision: 07/10/2026 National case Controller: Centro Radiologico Madonna della Bruna S.r.l. Processor: MedStore Saronno S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 25 (Data protection by design and by default), Article 32 (Security of processing) Decision: Administrative fine Key words: Health and research, Fines, Privacy by design and by default, Controller/processor, Personal data breaches, Cybersecurity Summary of the Decision Origin of the case The Italian Data Protection Authority (DPA) received a report about the online medical reporting platform used by Centro Radiologico Madonna della Bruna. The complainant found that medical reports could be viewed without authentication by changing the numerical identifier at the end of a web address. The DPA investigated the healthcare centre, acting as controller, and MedStore Saronno, the IT provider appointed as processor for the platform. Key Findings The DPA confirmed that anyone using an ordinary browser could access other patients' medical reports by changing the final digits of the URL. The documents contained identifying information and health data. Reports dating back to 2020 also remained available because the automatic deletion mechanism had malfunctioned. The centre had failed to adequately oversee the security of processing entrusted to MedStore. The IT provider had not promptly installed an available security patch and had failed to ensure adequate protection against unauthorised access. The Authority established infringements of Articles 5(1)(e) and (f), 25 and 32 GDPR by the centre, and Articles 5(1)(f) and 32 GDPR by MedStore. Decision The Italian DPA imposed an administrative fine of EUR 16 000 on Centro Radiologico Madonna della Bruna and EUR 12 000 on MedStore Saronno, totalling EUR 28 000. The provider installed the security patch after the vulnerability was reported. The DPA did not impose further corrective m",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4220e1df-2fda-81af-8503-e04440dcddab",
-      "title": "Italian DPA fines Meta EUR 805 million for unlawful access to Facebook users’ photo galleries",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-meta-eur-805-million-for-unlawful-access-to-facebook-users-photo-galleries_en",
-      "published": "2026-11-18",
-      "summary": "Background information Date of final decision: 13/11/2026 National case Controller: Meta Platforms Ireland Limited Decision: Administrative fine, Compliance order Key words: Fines, Online platforms Summary of the Decision Origin of the case The Italian Data Protection Authority (DPA) launched an investigation following a complaint submitted in July 2025 by the Bolzano Consumer Protection Centre concerning Facebook's access to users' smartphone photo galleries. The investigation focused on the feature “Get suggestions from your gallery while browsing Facebook”, which displays photos and videos stored on Android devices as suggestions for sharing on the social network. The Authority carried out a technical analysis of the feature and examined whether Meta had obtained valid consent and adequately informed users before accessing information stored on their devices. Key Findings The investigation found that Facebook requested a single system permission to access photos and videos for several different functions. The request was preceded by a generic notice referring to enabling other features, without clearly explaining that access would also enable gallery suggestions. The feature was enabled by default, although it could operate only after system permission had been granted. Once authorised, the app could access the device's multimedia archive on an ongoing basis. The DPA found that Meta had not obtained specific, informed consent for this feature, in breach of Article 122 of the Italian Data Protection Code. The Authority rejected Meta's jurisdictional objection, noting that the ePrivacy framework does not provide for the GDPR's One-Stop-Shop mechanism. Decision The Italian DPA imposed an administrative fine of EUR 805 million on Meta Platforms Ireland Limited . It ordered Meta, within 60 days of notification, to introduce a separate, specific consent request, provide clear information and keep the feature disabled by default, including for existing users. If Meta fa",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4220e1df-2fda-8148-9e78-dc118f0b7d83",
-      "title": "Italian DPA fines a company EUR 25 500 over employee access rights and corporate email accounts",
-      "url": "https://www.edpb.europa.eu/news/italian-dpa-fines-a-company-eur-25-500-over-employee-access-rights-and-corporate-email_en",
-      "published": "2026-11-18",
-      "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Techpartner S.r.l. Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Decision: Administrative fine, Compliance order Key words: Fines, Basic principles, Data subjects rights Summary of the Decision Origin of the case The Italian Data Protection Authority (DPA) received a complaint from a former employee of Techpartner concerning an inadequate response to a request to access personal data processed during employment. The DPA also examined the company's internal policies governing employees' individual corporate email accounts, including their management after employment ended. Key Findings The company did not respond to the former employee's access request within the deadline required by the GDPR. The company replied only after the DPA opened its investigation, approximately nine months after the request. Its internal rules also allowed former employees' email accounts to remain active for three to six months after termination, with the possibility of reading incoming messages. The DPA found this incompatible with the principles of lawfulness, data minimisation and storage limitation. It confirmed infringements of Articles 5(1)(a), (c) and (e), 12(3) and 15 GDPR. Other allegations concerning video surveillance and occupational medical information did not result in established infringements. Decision The Italian DPA imposed two administrative fines on Techpartner: EUR 9 500 for failing to respond to the access request within the prescribed deadline and EUR 16 000 for unlawful processing involving corporate email accounts. The total fine was EUR 25 500. The company was ordered to bring its internal IT policies into compliance with data protection requirements within 60 days of notification",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "41d0e1df-2fda-811a-8ea0-d8f297772c62",
-      "title": "Conservation des mots de passe clients en clair : la CNIL prononce une sanction de 5 millions d’euros",
-      "url": "https://www.cnil.fr/fr/conservation-des-mots-de-passe-sanction-5-millions-deuros",
-      "published": "2026-11-18",
-      "summary": "En novembre 2026, la CNIL a infligé une sanction de 5&nbsp;millions d’euros à une société en raison de l’insuffisance des mesures prises pour assurer la sécurité des données de ses clients et d’une durée excessive de conservation des données.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "41d0e1df-2fda-8163-bb90-e5843acaa47b",
-      "title": "Le Groupe VYV et la CNIL publient « La Voix des jeunesses » : une enquête pour éclairer les usages de l’IA conversationnelle",
-      "url": "https://www.cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
-      "published": "2026-11-18",
-      "summary": "Alors que près d’un jeune sur deux se confie à une IA sur des sujets intimes, avec le livret «&nbsp;La Voix des jeunesses&nbsp;», le Groupe VYV, premier acteur mutualiste de santé et de protection sociale en France, et la CNIL croisent enquête européenne, témoignages, et expertises pour éclairer les enjeux de santé mentale et de vie privée liés à ces nouveaux usages.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "41c0e1df-2fda-81ca-a36a-e3fcfd641175",
-      "title": "Cornélie Koguciuk wint AP-scriptieprijs 2026",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/cornelie-koguciuk-wint-ap-scriptieprijs-2026",
-      "published": "2026-11-18",
-      "summary": "Cornélie Koguciuk (Tilburg University) heeft met haar masterscriptie ‘Sensitive Data, Vulnerable Bodies: Assessing GDPR Protections for Privacy And Autonomy in Reproductive Health Apps’ de tweede editie van de AP-scriptieprijs gewonnen. Dit werd bekendgemaakt tijdens de prijsuitreiking in Den Haag op maandag 16 november.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "41c0e1df-2fda-81c5-a4d4-c0b7050f85cb",
-      "title": "Processing of personal data by Europol: the Court of Justice confirms that the action brought by the EDPS against the amendment of the Europol regulation is inadmissible",
-      "url": "https://idpc.org.mt/news-latest/processing-of-personal-data-by-europol-the-court-of-justice-confirms-that-the-action-brought-by-the-edps-against-the-amendment-of-the-europol-regulation-is-inadmissible/",
-      "published": "2026-11-18",
-      "summary": "Processing of personal data by Europol: the Court of Justice confirms that the action brought by the EDPS against the amendment of the Europol regulation is inadmissible &#160; 18 November 2026 The European Court of Justice confirmed in a judgement that the action brought by the European Data Protection Supervisor (EDPS) against the amendment of [&#8230;] The post Processing of personal data by Europol: the Court of Justice confirms that the action brought by the EDPS against the amendment of the Europol regulation is inadmissible appeared first on IDPC .",
-      "regulator": "IDPC",
-      "region": "Europa",
-      "country": "MT",
-      "type": "Noticias",
-      "feed_url": "https://idpc.org.mt/feed/"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
