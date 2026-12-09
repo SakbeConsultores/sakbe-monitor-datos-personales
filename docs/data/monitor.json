@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T07:03:47.344880+00:00",
-  "total_items": 70,
+  "generated_at": "2026-12-09T01:15:50.648970+00:00",
+  "total_items": 67,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,54 @@
     }
   ],
   "items": [
+    {
+      "id": "4310e1df-2fda-81ee-8b4f-f6f9c5045402",
+      "title": "Ústavní soud potvrdil názor Úřadu, že stížnost podle GDPR nezakládá právo na uložení pokuty",
+      "url": "https://uoou.gov.cz/novinky/vse/ustavni-soud-potvrdil-nazor-uradu-ze-stiznost-podle-gdpr-nezaklada-pravo-na-ulozeni-pokuty",
+      "published": "2026-12-08",
+      "summary": "Řízení o přestupku je samostatným řízením a rozhodnutí v něm není rozhodnutím o stížnosti podle čl. 77 GDPR. Tento závěr potvrdil Ústavní soud v nálezu vyhlášeném 1. prosince 2026.",
+      "regulator": "ÚOOÚ (CZ)",
+      "region": "Europa",
+      "country": "CZ",
+      "type": "Noticias",
+      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
+    },
+    {
+      "id": "4310e1df-2fda-8130-8eeb-fecfa086d689",
+      "title": "Ústavní soud potvrdil názor Úřadu, že stížnost podle GDPR nezakládá právo na uložení pokuty",
+      "url": "https://uoou.gov.cz/ustavni-soud-potvrdil-nazor-uradu-ze-stiznost-podle-gdpr-nezaklada-pravo-na-ulozeni-pokuty-1",
+      "published": "2026-12-08",
+      "summary": "Praha, 8. 12. 2026 – Řízení o přestupku je samostatným řízením a rozhodnutí v něm není rozhodnutím o stížnosti podle čl. 77 GDPR. Tento závěr potvrdil Ústavní soud v nálezu vyhlášeném 1. prosince 2026.",
+      "regulator": "ÚOOÚ (CZ)",
+      "region": "Europa",
+      "country": "CZ",
+      "type": "Noticias",
+      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
+    },
+    {
+      "id": "4310e1df-2fda-81fa-ab63-ef55ea1f7c88",
+      "title": "IMY godkänner bindande företagsbestämmelser (BCR) för Optimizely-koncernen",
+      "url": "https://www.imy.se/nyheter/imy-godkanner-bindande-foretagsbestammelser-bcr-for-optimizely-koncernen/",
+      "published": "2026-12-08",
+      "summary": "Integritetsskyddsmyndigheten (IMY) har godkänt bindande företagsbestämmelser (BCR) för Optimizely-koncernen. Optimizely kan nu föra över personuppgifter till koncernbolag utanför EU med stöd av dessa.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "4310e1df-2fda-8126-802d-de73f27fc619",
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "url": "https://www.cnil.fr/fr/paname",
+      "published": "2026-12-08",
+      "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
     {
       "id": "4300e1df-2fda-8142-88d7-ff45dd6d3c4f",
       "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt",
@@ -821,90 +869,6 @@
       "country": "FR",
       "type": "Noticias",
       "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4220e1df-2fda-8105-bcd2-e2d60d841a24",
-      "title": "The Norwegian Data Protection Authority fines Social Garden AS for publishing personal data without a lawful basis",
-      "url": "https://www.edpb.europa.eu/news/the-norwegian-data-protection-authority-fines-social-garden-as-for-publishing-personal-data_en",
-      "published": "2026-11-19",
-      "summary": "Background information Date of final decision: 13/11/2026 Cross-border case One-Stop-Shop Procedure: the decision was taken by national supervisory authorities following the One-Stop-Shop cooperation procedure (OSS) If cross-border, LSA: Norway and CSAs: Sweden, Denmark Controller: Social Garden AS Legal References: Article 6 (Lawfulness of processing), Article 9 (Processing of special categories of personal data) Decision: Administrative fine Key words: Basic principles, Legal basis, Fines, Online platforms, Cooperation between authorities Summary of the Decision Origin of the case The company operates several dating websites, including skeiv.no, kristendate.no, kristendate.se and kristendate.dk, targeting queer and religious target groups. In 2024, the Data Protection Authority received a complaint about the company from a user of skeiv.no. The complainant discovered that members’ photos and other profile information were publicly accessible to anyone visiting the website. Key Findings In the investigation, the Data Protection Authority considered whether this involved the processing of special categories of personal data and whether valid consent had been obtained for the processing. The Data Protection Authority found that the company had published the complainant’s and other members’ photos and profile information (including names, ages and places of residence) on the homepages of its dating websites without a valid lawful basis for processing the data. Further, the Data Protection Authority found that the company’s consent mechanism did not meet the requirements of the GDPR. The Data Protection Authority also concluded that information revealing that someone uses these dating services in itself constitutes a special category of personal data. The infringements affected approximately 17,000 members across the four dating sites. This practice had been ongoing for several years, dating back at least to the GDPR’s entry into force in 2018. Decision The Data Protec",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4220e1df-2fda-81b5-bd0f-e9a34f97298d",
-      "title": "EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities",
-      "url": "https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en",
-      "published": "2026-11-19",
-      "summary": "Brussels, 19 November - The EDPB met on 17 November with Commissioners and representatives of the Data Protection Authorities (DPAs) from the countries and the international organisation with an EU adequacy decision. This gathering marked the third of its kind, following the first one in October 2024 and the second one in December 2025 . The meeting was an opportunity to discuss the joint activities carried out in 2026 and identify the way forward for 2027. “The authorities in this network are essential partners for the EDPB: together we can advance privacy and data protection on a global scale. The engagement at this meeting reflects our collective commitment to addressing today's most pressing data protection challenges. With technology operating on a global scale, we must work together to address the shared issues we face in different parts of the world. I look forward to continuing and strengthening our cooperation.” EDPB Chair, Anu Talus Focus for 2027 The network has identified two priority topics for knowledge-sharing in 2027: Wearable devices with a special focus on smart glasses Privacy preserving age assurance The participants also agreed to continue discussing enforcement cooperation. Background An adequacy decision is a key-mechanism in EU data protection legislation which allows free flow of personal data from Europe to third countries or an international organisation offering an adequate level of data protection.* To date, the following countries and international organisation benefit from this: Andorra, Argentina, Brazil, Canada, Faroe Islands, Guernsey, Israel, Isle of Man, Japan, Jersey, New Zealand, Republic of Korea, Switzerland, United Kingdom, Uruguay, United States, and the European Patent Organisation. Note to editors *The European Commission has the power to determine, on the basis of Art. 45 of Regulation (EU) 2016/679 whether a country outside the EU offers an adequate level of data protection. The adoption of an adequacy decision involves:",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "4220e1df-2fda-81fb-bee5-e9c2c27e143b",
-      "title": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
-      "url": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-      "published": "2026-11-19",
-      "summary": "Background information Date of final decision: 16/10/2026 National case Controller: Private individual Legal References: Article 6(1) (Lawfulness of processing) Decision: Administrative fine Key words: Legal basis, Fines, GDPR enforcement, Basic principles Summary of the Decision Origin of the case The Data Protection Authority received a complaint from an individual who had been subject to a credit check carried out by a private individual. The individual had access to a credit information service through their work and had used it to carry out a credit check on the complainant for personal purposes. The information obtained from the credit check was subsequently published in various Facebook groups. Key Findings The Data Protection Authority concluded that the credit check was carried out for personal purposes and was unrelated to the work of the individual concerned. The Data Protection Authority therefore concluded that neither the credit check nor the subsequent publication of the information had a lawful basis under Article 6(1) of the GDPR. Decision The Data Protection Authority issued a decision imposing an administrative fine of EUR 940 on the individual for carrying out an unlawful credit check and publishing the information. For further information: Norwegian Press Release: Gebyr for kredittvurdering og publisering av personopplysningar utan rettsleg grunnlag English Press Release: Fine for credit check and publication of personal data without a lawful basis",
-      "regulator": "EDPB",
-      "region": "Europa",
-      "country": "UE",
-      "type": "Noticias",
-      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
-    },
-    {
-      "id": "41d0e1df-2fda-81fc-bab5-f0fc7e26093a",
-      "title": "Místopředseda ÚOOÚ se zúčastnil významného mezinárodního fóra Global Privacy Assembly",
-      "url": "https://uoou.gov.cz/novinky/vse/mistopredseda-uoou-petr-jager-se-zucastnil",
-      "published": "2026-11-19",
-      "summary": "Místopředseda Úřadu pro ochranu osobních údajů Mgr. Petr Jäger, Ph. D. se ve dnech 16. – 17. listopadu v Bruselu zúčastnil uzavřeného zasedání Světového shromáždění pro ochranu soukromí (Global Privacy Assembly – GPA) pořádaného v rámci 48. výroční konference GPA. Sešlo se na něm více než 200 členů tohoto globálního uskupení.",
-      "regulator": "ÚOOÚ (CZ)",
-      "region": "Europa",
-      "country": "CZ",
-      "type": "Noticias",
-      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
-    },
-    {
-      "id": "41d0e1df-2fda-81c6-a821-fa10f427a0cf",
-      "title": "AP raadt aankoop AI-camerabrillen af: ernstige risico’s voor gebruikers en omstanders",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders",
-      "published": "2026-11-19",
-      "summary": "De Autoriteit Persoonsgegevens (AP) raadt consumenten af om een AI-camerabril te kopen voor algemeen gebruik. Uit eigen studie naar zes AI-camerabrillen blijkt dat deze niet alleen de privacy van omstanders in gevaar brengen, maar ook de veiligheid van gebruikers en mensen om hen heen. Zo gaf een bril tijdens een nagebootste reanimatie ten onrechte aan dat er een ambulance onderweg was. Ook hielden de brillen onvoldoende rekening met de veiligheid van minderjarigen en vond de AP beveiligingsproblemen in de software.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "41d0e1df-2fda-8139-b341-f1ef153c317f",
-      "title": "EDPB publiceert definitieve guidelines over gerechtvaardigd belang",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/edpb-publiceert-definitieve-guidelines-over-gerechtvaardigd-belang",
-      "published": "2026-11-19",
-      "summary": "De European Data Protection Board (EDPB) heeft definitieve guidelines aangenomen over het verwerken van persoonsgegevens op grond van een gerechtvaardigd belang. Hierin kunnen organisaties lezen wanneer en hoe ze deze grondslag uit de Algemene verordening gegevensbescherming (AVG) mogen gebruiken.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "41d0e1df-2fda-817c-9a9a-cd36dcad2630",
-      "title": "La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-el-estatuto-del-delegado-proteccion-datos-independencia-garantias",
-      "published": "2026-11-19",
-      "summary": "La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses AEPD Jue, 19/11/2026 El documento reúne los criterios de la Agencia sobre designación, posición, rendición de cuentas, garantías frente al cese y conflictos de intereses de las personas delegadas de protección de datos (DPD) en el sector público y privado Se interpretan las garantías del RGPD y de la LOPDGDD a la luz de la jurisprudencia del TJUE y de los criterios europeos más recientes La publicación se ha elaborado en dos rondas de diálogo con las asociaciones profesionales de la privacidad y con delegados y delegadas del sector público, en el marco del principio ‘AEPD Abierta’ del Plan Estratégico 2025-2030 El documento se completará con buenas prácticas ante conflictos de intereses y con el análisis de la relación entre las funciones del DPD y las cuestiones vinculadas a la IA Acceso a El estatuto del delegado de protección de datos. Orientaciones sobre el marco de actuación, independencia, garantías organizativas y conflictos de intereses",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
