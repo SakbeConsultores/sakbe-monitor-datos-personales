@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T05:38:54.518493+00:00",
-  "total_items": 64,
+  "generated_at": "2026-12-10T09:24:33.841108+00:00",
+  "total_items": 67,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,42 @@
     }
   ],
   "items": [
+    {
+      "id": "4320e1df-2fda-813f-af61-dedbb2d314c4",
+      "title": "Ny rapport: IMY vägleder för säker användning av modellagnostisk AI",
+      "url": "https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/",
+      "published": "2026-12-10",
+      "summary": "Integritetsskyddsmyndigheten (IMY) ger vägledning om AI-tjänster som erbjuder flera modeller, så kallad modellagnostisk AI. Saken har undersökts i ett pilotprojekt tillsammans med Lidköpings kommun och AI-bolaget Intric.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "4320e1df-2fda-81fa-acd8-cb52365a503c",
+      "title": "AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen",
+      "published": "2026-12-10",
+      "summary": "Van alle klachten die de Autoriteit Persoonsgegevens (AP) jaarlijks krijgt, gaan er ongeveer tweeduizend over organisaties die privacyrechten van mensen schenden. Mensen trekken vooral aan de bel bij de AP wanneer organisaties geen gehoor geven aan het verzoek om hun eigen gegevens in te zien. Dat blijkt uit onderzoek van de AP.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4320e1df-2fda-8140-91d5-c4af320d4131",
+      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+      "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+      "published": "2026-12-10",
+      "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
     {
       "id": "4320e1df-2fda-81fb-8a39-fb87cc5910bc",
       "title": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
