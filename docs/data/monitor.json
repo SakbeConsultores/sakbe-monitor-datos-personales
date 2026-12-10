@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T05:32:56.298648+00:00",
-  "total_items": 67,
+  "generated_at": "2026-12-10T05:38:54.518493+00:00",
+  "total_items": 64,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,30 @@
     }
   ],
   "items": [
+    {
+      "id": "4320e1df-2fda-81fb-8a39-fb87cc5910bc",
+      "title": "Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling",
+      "published": "2026-12-09",
+      "summary": "AI-ontwikkelaars kunnen vanaf vandaag bij toezichthouders terecht voor deskundige begeleiding bij de ontwikkeling van innovatieve AI-systemen. Staatssecretaris Willemijn Aerdts van Digitale Economie en Soevereiniteit heeft vandaag de Dutch AI Regulatory Sandbox (DARS) geopend. Met dit gezamenlijke initiatief van de Autoriteit Persoonsgegevens (AP) en de Rijksinspectie Digitale Infrastructuur (RDI) krijgen ontwikkelaars al tijdens het ontwikkelproces meer duidelijkheid over de toepassing van de Europese AI-verordening.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4320e1df-2fda-81e3-a470-f33be905ec0d",
+      "title": "Targeted advertising on Facebook and Instagram: ECJ upholds a decision of the EDPB concerning Meta as lawful",
+      "url": "https://idpc.org.mt/news-latest/targeted-advertising-on-facebook-and-instagram-ecj-upholds-a-decision-of-the-edpb-concerning-meta-as-lawful/",
+      "published": "2026-12-09",
+      "summary": "Targeted advertising on Facebook and Instagram: ECJ upholds a decision of the EDPB concerning Meta as lawful &#160; 09 December 2026 The General Court of the European Court of Justice rules that the European Data Protection Board (EDPB) was justified in requiring the Irish authority to impose a ban, applicable throughout the European Economic Area, [&#8230;] The post Targeted advertising on Facebook and Instagram: ECJ upholds a decision of the EDPB concerning Meta as lawful appeared first on IDPC .",
+      "regulator": "IDPC",
+      "region": "Europa",
+      "country": "MT",
+      "type": "Noticias",
+      "feed_url": "https://idpc.org.mt/feed/"
+    },
     {
       "id": "4310e1df-2fda-81ee-8b4f-f6f9c5045402",
       "title": "Ústavní soud potvrdil názor Úřadu, že stížnost podle GDPR nezakládá právo na uložení pokuty",
@@ -809,66 +833,6 @@
       "country": "HR",
       "type": "Noticias",
       "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4220e1df-2fda-81e5-bf59-e35e30b50251",
-      "title": "El adjunto de la AEPD, Francisco Pérez Bes, elegido miembro de la Mesa del Convenio 108, el tratado internacional de referencia en protección de datos",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/adjunto-de-aepd-francisco-perez-bes-elegido-miembro-mesa-convenio-108",
-      "published": "2026-11-20",
-      "summary": "El adjunto de la AEPD, Francisco Pérez Bes, elegido miembro de la Mesa del Convenio 108, el tratado internacional de referencia en protección de datos AEPD Vie, 20/11/2026 La Agencia se incorpora así al órgano que dirige los trabajos del Comité del Convenio 108 del Consejo de Europa, en el que participan más de 50 países de Europa, América y África Esta elección se ha producido en Estrasburgo, durante la 51ª reunión plenaria del Comité, celebrada del 18 al 20 de noviembre Pérez Bes formará parte de la Mesa durante los próximos dos años, un periodo clave ante la futura entrada en vigor de una nueva versión del Convenio, conocida como Convenio 108+",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "41e0e1df-2fda-8172-8aac-ff8790a2c17e",
-      "title": "IDPC officials attend GPA48 and other meetings in Brussels",
-      "url": "https://idpc.org.mt/news-latest/idpc-officials-attend-gpa48-and-other-meetings-in-brussels/",
-      "published": "2026-11-20",
-      "summary": "IDPC officials attend GPA48 and other meetings in Brussels &#160; 20 November 2026 Malta’s Information and Data Protection Commissioner, Reno Borg, together with Penelope Micallef Vassallo, Legal and European Affairs Senior Officer at the Office of the Information and Data Protection Commissioner (IDPC), attended the 48th Annual Conference of the Global Privacy Assembly (GPA48) held [&#8230;] The post IDPC officials attend GPA48 and other meetings in Brussels appeared first on IDPC .",
-      "regulator": "IDPC",
-      "region": "Europa",
-      "country": "MT",
-      "type": "Noticias",
-      "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "41e0e1df-2fda-81d6-a5a4-e96870ddf41a",
-      "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-      "url": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-      "published": "2026-11-20",
-      "summary": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de messages et fournisseurs de solutions, à effectuer un retour d’expérience jusqu’au 3 décembre 2026.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "41e0e1df-2fda-8197-8945-fad2c6987bdd",
-      "title": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-      "url": "https://www.cnil.fr/fr/48e-gpa",
-      "published": "2026-11-20",
-      "summary": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de 80 pays, a adopté cinq résolutions dont deux sur l’Intelligence artificielle lors de sa réunion annuelle de novembre 2026.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "41e0e1df-2fda-816c-8bcc-dc1b00f8f677",
-      "title": "IA et éducation : une résolution mondiale pour la protection des données",
-      "url": "https://www.cnil.fr/fr/gpa-ia-education",
-      "published": "2026-11-20",
-      "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle dans le secteur de l’éducation. La CNIL revient sur les onze principes clés et les engagements pris.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
     },
     {
       "id": "42b0e1df-2fda-81fd-a0e8-da9fc0746ff1",
