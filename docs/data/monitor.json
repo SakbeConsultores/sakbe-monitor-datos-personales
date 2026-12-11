@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T07:34:40.586990+00:00",
-  "total_items": 70,
+  "generated_at": "2026-12-11T10:52:15.226944+00:00",
+  "total_items": 74,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,54 @@
     }
   ],
   "items": [
+    {
+      "id": "4330e1df-2fda-8161-ba9b-e0ef6821c4df",
+      "title": "EU-domstolen bekräftar EDPB-beslut om Meta",
+      "url": "https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/",
+      "published": "2026-12-11",
+      "summary": "I en ny dom slår EU-domstolen (Tribunalen) fast att ett beslut från Europeiska dataskyddsstyrelsen (EDPB), om att förbjuda Metas behandling av personuppgifter på Facebook och Instagram för beteendestyrd annonsering, var lagenligt. Domen innehåller viktiga klargöranden om EDPB:s hantering av brådskande bindande beslut.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "4330e1df-2fda-8190-b641-d59c15087012",
+      "title": "IDPC and NAB sign cooperation agreement to strengthen GDPR certification framework",
+      "url": "https://idpc.org.mt/news-latest/targeted-advertising-on-fidpc-and-nab-sign-cooperation-agreement-to-strengthen-gdpr-certification-framework/",
+      "published": "2026-12-11",
+      "summary": "IDPC and NAB sign cooperation agreement to strengthen GDPR certification framework &#160; 11 December 2026 The Information and Data Protection Commissioner (IDPC), Dr Reno Borg, and the National Accreditation Board (Malta) (NAB), represented by Ing. Claudio Boffa, signed a cooperation agreement on 10 December 2026 aimed at strengthening collaboration in the accreditation and oversight of [&#8230;] The post IDPC and NAB sign cooperation agreement to strengthen GDPR certification framework appeared first on IDPC .",
+      "regulator": "IDPC",
+      "region": "Europa",
+      "country": "MT",
+      "type": "Noticias",
+      "feed_url": "https://idpc.org.mt/feed/"
+    },
+    {
+      "id": "4330e1df-2fda-8145-bca4-cc429e6e1b0e",
+      "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "url": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "published": "2026-12-11",
+      "summary": "Vous utilisez un logiciel pour trier des candidatures, attribuer des aides ou orienter des usagers ? Le RGPD encadre les décisions prises sans intervention humaine significative lorsqu’elles ont des conséquences importantes pour une personne. Cette FAQ vous aide à déterminer si l’article 22 du RGPD s’applique à votre situation.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "4330e1df-2fda-813a-b021-e85396996f66",
+      "title": "Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios",
+      "published": "2026-12-11",
+      "summary": "Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias AEPD Vie, 11/12/2026 El documento ha sido elaborado de forma conjunta por la AEPD, la APDCAT, la AVPD y el CTPDA, y se publica tras la aprobación del nuevo Estatuto del Estudiantado Universitario, que se aplica a casi 1,9 millones de estudiantes Las Autoridades consideran que el Estatuto protege frente a la difusión indiscriminada de las notas, pero no impide comunicarlas identificando al estudiante cuando sea necesario y proporcionado Los criterios compatibilizan la protección de datos con el derecho a la educación, las garantías de una evaluación objetiva y la transparencia El texto analiza situaciones en las que puede estar justificado que se conozcan las notas de otros estudiantes y a quién corresponden, y facilita que las universidades establezcan pautas generales para su profesorado",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
     {
       "id": "4330e1df-2fda-81f1-8db4-c6380bf749e6",
       "title": "Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)",
