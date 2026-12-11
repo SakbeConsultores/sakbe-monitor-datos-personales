@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T09:24:33.841108+00:00",
-  "total_items": 67,
+  "generated_at": "2026-12-11T07:34:40.586990+00:00",
+  "total_items": 70,
   "regions": [
     "LatAm",
     "Europa"
@@ -331,6 +331,30 @@
   ],
   "items": [
     {
+      "id": "4330e1df-2fda-81f1-8db4-c6380bf749e6",
+      "title": "Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria",
+      "published": "2026-12-10",
+      "summary": "Sinds afgelopen november doen 23 organisaties alvast ervaring op met de grondrechtenbeoordeling voor AI-systemen (FRIA). Vanwege de grote belangstelling heeft de Autoriteit Persoonsgegevens (AP) het aantal deelnemers meer dan verdubbeld. Tijdens de pilot, die loopt tot en met maart 2027, doen organisaties en toezichthouders samen praktijkervaring op met deze nieuwe verplichting uit de AI-verordening en het bijbehorende Europese rapportageformulier. De AP publiceert nu de eerste voortgangsrapportage over de FRIA-pilot.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4330e1df-2fda-81e0-8020-ef8199fe4c40",
+      "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
+      "published": "2026-12-10",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
       "id": "4320e1df-2fda-813f-af61-dedbb2d314c4",
       "title": "Ny rapport: IMY vägleder för säker användning av modellagnostisk AI",
       "url": "https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/",
@@ -449,6 +473,18 @@
       "country": "NL",
       "type": "Noticias",
       "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4330e1df-2fda-8131-9fa3-e5260bebda43",
+      "title": "ANTAI fortalece la transparencia y la integridad pública mediante jornada de capacitación contra la corrupción",
+      "url": "https://antai.gob.pa/antai-fortalece-la-transparencia-y-la-integridad-publica-mediante-jornada-de-capacitacion-contra-la-corrupcion/",
+      "published": "2026-12-04",
+      "summary": "Tiempo de lectura: 4 minutos Panamá, 4 de diciembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) desarrolló la jornada de capacitación “La lucha contra la corrupción: justicia, ética e integridad pública”, que reunió a más de 270 servidores públicos, con el objetivo de fortalecer sus conocimientos y capacidades en materia de transparencia, legalidad, prevención [&#8230;]",
+      "regulator": "ANTAI",
+      "region": "LatAm",
+      "country": "PA",
+      "type": "Noticias",
+      "feed_url": "https://antai.gob.pa/feed/"
     },
     {
       "id": "42c0e1df-2fda-8149-85c3-d5db988a0d25",
