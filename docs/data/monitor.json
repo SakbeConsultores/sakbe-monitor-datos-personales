@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T10:52:15.226944+00:00",
-  "total_items": 74,
+  "generated_at": "2026-12-12T07:37:51.040187+00:00",
+  "total_items": 75,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4340e1df-2fda-810b-a475-f17a2304d5c2",
+      "title": "IMY släpper vägledningsserie om DSO:s roll och involvering i verksamheten",
+      "url": "https://www.imy.se/nyheter/imy-slapper-vagledningsserie-om-dsos-roll-och-involvering-i-verksamheten/",
+      "published": "2026-12-11",
+      "summary": "Integritetsskyddsmyndigheten (IMY) har tagit fram en ny vägledning om dataskyddsombudets roll och ställning. Vägledningen ska vara ett stöd för vd:ar, myndighetschefer och andra i ledande position i verksamheter som behandlar personuppgifter.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
     {
       "id": "4330e1df-2fda-8161-ba9b-e0ef6821c4df",
       "title": "EU-domstolen bekräftar EDPB-beslut om Meta",
