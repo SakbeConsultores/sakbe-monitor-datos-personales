@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T10:58:18.332524+00:00",
-  "total_items": 75,
+  "generated_at": "2026-12-13T05:55:11.410966+00:00",
+  "total_items": 70,
   "regions": [
     "LatAm",
     "Europa"
@@ -900,66 +900,6 @@
       "url": "https://azop.hr/gostujuce-predavanje-na-vern-u-kako-ai-mijenja-odnose-s-javnoscu/",
       "published": "2026-11-24",
       "summary": "Načelnica Sektora za EU, međunarodnu suradnju i pravne poslove Agencije za zaštitu osobnih podataka i potpredsjednica Odbora za zaštitu podataka Vijeća Europe – Odbora Konvencije 108, Anamarija Mladinić, održala je gostujuće predavanje za studente na VERN-u, u okviru nastave na kolegiju Umjetna inteligencija u odnosima s javnošću predavača doc. dr. sc. Alena Kišića. U predavanju [&#8230;] Objava Gostujuće predavanje na VERN-u: „Kako AI mijenja odnose s javnošću“ pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
-      "regulator": "AZOP",
-      "region": "Europa",
-      "country": "HR",
-      "type": "Noticias",
-      "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4220e1df-2fda-8152-b156-ff8a31282f3c",
-      "title": "Contrôles de la CNIL : une charte pour tout comprendre",
-      "url": "https://www.cnil.fr/fr/controles-de-la-cnil-une-charte-pour-tout-comprendre",
-      "published": "2026-11-23",
-      "summary": "La CNIL peut effectuer des contrôles auprès de l’ensemble des organismes qui traitent des données personnelles. Afin d’assurer une plus grande transparence sur cette activité et favoriser le bon déroulement des investigations, la CNIL présente une charte des contrôles.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4220e1df-2fda-8145-abcf-c4112091a3c2",
-      "title": "Découvrez les lauréats du concours Trophées des classes 2026 « Comment je protège ma vie privée en ligne ? »",
-      "url": "https://www.cnil.fr/fr/trophees-des-classes-2026-laureats",
-      "published": "2026-11-23",
-      "summary": "La CNIL et le ministère de l’Éducation nationale dévoilent les classes gagnantes de l’édition 2026 des «&nbsp;Trophées des classes&nbsp;», un concours pour sensibiliser les élèves à leurs droits numériques et à la citoyenneté en ligne.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4220e1df-2fda-8186-96e4-d7bd90abc785",
-      "title": "Trophées des classes 2027 - Ensemble, tous protégés sur Internet !",
-      "url": "https://www.cnil.fr/fr/trophees-des-classes-2027",
-      "published": "2026-11-23",
-      "summary": "Le ministère de l’Éducation nationale et la CNIL organisent le concours Trophées des classes dont la thématique, pour cette édition 2027, est&nbsp;: «&nbsp;Comment je sécurise mes données personnelles en ligne&nbsp;?&nbsp;».",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4220e1df-2fda-814d-80cc-cfa663726ace",
-      "title": "Dobar popust ili internetska prijevara? Savjeti za sigurnu kupovinu uoči Black Friday-a",
-      "url": "https://azop.hr/dobar-popust-ili-internetska-prijevara-savjeti-za-sigurnu-kupovinu-uoci-black-friday-a/",
-      "published": "2026-11-23",
-      "summary": "Ovih dana izloženi smo oglasima raznih trgovaca koji nude velike popuste i rasprodaje uoči Black Friday-a, No, među njima kriju se i brojne lažne internetske stranice koje imitiraju poznate modne brandove i internetske trgovine. Iako su Black Friday i Cyber Monday za mnoge građane prilika za povoljniju kupovinu, za prevarante je to idealna prilika za [&#8230;] Objava Dobar popust ili internetska prijevara? Savjeti za sigurnu kupovinu uoči Black Friday-a pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
-      "regulator": "AZOP",
-      "region": "Europa",
-      "country": "HR",
-      "type": "Noticias",
-      "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4220e1df-2fda-81c2-be21-f0f3897df6cc",
-      "title": "Phishing napadi – kako ih prepoznati i zaštititi se",
-      "url": "https://azop.hr/15282-2/",
-      "published": "2026-11-23",
-      "summary": "Phishing napadi – kako ih prepoznati i zaštititi se Phishing se odnosi na internetske prijevare u vidu lažnih e-poruka koje izgledaju kao da su ih poslale legitimne organizacije (primjerice banka, tijelo javne vlasti ili internet stranica za kupovinu), a koje primatelja navode na dijeljenje osobnih, financijskih ili sigurnosnih podataka. Na ovaj način prevaranti dobivaju pristup [&#8230;] Objava Phishing napadi &#8211; kako ih prepoznati i zaštititi se pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
       "regulator": "AZOP",
       "region": "Europa",
       "country": "HR",
