@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T11:58:00.234865+00:00",
-  "total_items": 66,
+  "generated_at": "2026-12-15T15:21:33.907605+00:00",
+  "total_items": 69,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,42 @@
     }
   ],
   "items": [
+    {
+      "id": "4370e1df-2fda-8111-9747-df0456a473ef",
+      "title": "IMY granskar polisens användning av dna-baserade släktforskningsdatabaser",
+      "url": "https://www.imy.se/nyheter/imy-granskar-polisens-anvandning-av-dna-baserade-slaktforskningsdatabaser/",
+      "published": "2026-12-15",
+      "summary": "Sedan den 1 juli 2025 har Polismyndigheten möjlighet att använda dna-baserade släktforskningsdatabaser för att identifiera personer som misstänks för vissa grova brott. Integritetsskyddsmyndigheten (IMY) inleder nu en granskning av användningen.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "4370e1df-2fda-8162-8d8f-f452610e9cf9",
+      "title": "La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales",
+      "published": "2026-12-15",
+      "summary": "La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales AEPD Mar, 15/12/2026",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
+    {
+      "id": "4370e1df-2fda-810d-828a-d0173f8c7247",
+      "title": "Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request",
+      "url": "https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en",
+      "published": "2026-12-15",
+      "summary": "Background information Date of final decision: 20/10/2026 National case Controller: Natural person Legal References: Article 5 (Principles relating to processing of personal data), Article 12 (Transparent information, communication and modalities for the exercise of the rights of the data subject), Article 15 (Right to access by the data subject), Article 13 (Information to be provided where personal data are collected from the data subject), Article 30 (Records of processing activities), Article 83 (General conditions for imposing administrative fines) Decision: Administrative fine Key words: Health and research Summary of the Decision Origin of the case The Greek Data Protection Authority (DPA) examined a complaint lodged against a natural person (acting as a data controller) concerning the unlawful processing of the complainant’s personal data and the failure to comply with the complainant’s right of access. Key Findings The Greek DPA found that the defendant, a medical student, had unlawfully processed personal data in the context of a private preventive healthcare campaign that he had organised with the aim of providing free screening tests for sexually transmitted infections (STIs) to the general public. More specifically, he had unlawfully conducted diagnostic tests for STIs on individuals, including the complainant, and had retained the test results in a file through which he was able to identify the complainant. The defendant had an organised structure in place and had made specific preparations for conducting the tests in question. Furthermore, when the complainant requested a copy of his test results, the defendant informed him that the results were negative and that they would be provided to him in an official document. However, he never provided a copy of the results. Additionally, the DPA found that the complainant had not been informed about the processing of his personal data, as the defendant had neither a specific privacy policy nor a record of pro",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
     {
       "id": "4370e1df-2fda-81c4-b922-c3ee74723ea7",
       "title": "Rapport social unique",
