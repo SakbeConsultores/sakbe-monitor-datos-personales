@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T15:21:33.907605+00:00",
-  "total_items": 69,
+  "generated_at": "2026-12-16T07:21:18.333801+00:00",
+  "total_items": 66,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4380e1df-2fda-816a-9af0-ff97af212adb",
+      "title": "Kraftig ökning av personuppgiftsincidenter som beror på dataintrång",
+      "url": "https://www.imy.se/nyheter/kraftig-okning-av-personuppgiftsincidenter-som-beror-pa-dataintrang/",
+      "published": "2026-12-15",
+      "summary": "Antalet anmälda personuppgiftsincidenter som beror på dataintrång har ökat kraftig under hösten 2026, framför allt vad gäller privat sektor. Ökningen är pågående och utvecklingen de senaste veckorna är oroande.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
     {
       "id": "4370e1df-2fda-8111-9747-df0456a473ef",
       "title": "IMY granskar polisens användning av dna-baserade släktforskningsdatabaser",
@@ -833,54 +845,6 @@
       "country": "HR",
       "type": "Noticias",
       "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4240e1df-2fda-81c3-8b57-f2b6fce5c8c3",
-      "title": "Ny rapport: Digitalisering av IVA-dagbok har stöd i GDPR",
-      "url": "https://www.imy.se/nyheter/ny-rapport-digitalisering-av-iva-dagbok/",
-      "published": "2026-11-26",
-      "summary": "Integritetsskyddsmyndigheten (IMY) har tillsammans med Södersjukhuset undersökt möjligheterna att digitalisera IVA-dagboken. Den är ett viktigt stöd för patienter så att de kan förstå vad som har hänt under tiden de varit nedsövda på intensivvårdsavdelning. Rapporten visar att det går att digitalisera IVA-dagboken med bra dataskydd.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4240e1df-2fda-81a6-b1da-f871f0c8bb34",
-      "title": "Ordre du jour de la séance plénière du 26 novembre 2026",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-26-novembre-2026",
-      "published": "2026-11-26",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 26 novembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4240e1df-2fda-810a-adb0-f3f77a17aace",
-      "title": "La AEPD y su Red de grupos de investigación suscriben una declaración con las prioridades para investigar en privacidad y nuevas tecnologías",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-y-su-red-de-grupos-de-investigacion-suscriben-declaracion-privacidad",
-      "published": "2026-11-26",
-      "summary": "La AEPD y su Red de grupos de investigación suscriben una declaración con las prioridades para investigar en privacidad y nuevas tecnologías AEPD Jue, 26/11/2026 El texto apuesta por una comunidad científica que reúna a distintas disciplinas y pase del conocimiento mutuo a los proyectos compartidos Recuerda que la normativa de protección de datos ya se aplica a los sistemas de inteligencia artificial que usan datos personales, y que las normas específicas sobre IA vienen a complementarla Propone facilitar la investigación con datos personales aprovechando las garantías que ya ofrece la normativa Acceso a la Declaración",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4240e1df-2fda-81d3-bbed-f1038b8c3cc5",
-      "title": "La AEPD, galardonada con el ‘Premio por la labor en Ciberdefensa’ en los Premios Escudo Digital",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-galardonada-con-premio-por-la-labor-en-ciberdefensa",
-      "published": "2026-11-26",
-      "summary": "La AEPD, galardonada con el ‘Premio por la labor en Ciberdefensa’ en los Premios Escudo Digital AEPD Jue, 26/11/2026 El premio reconoce la contribución de la Agencia a la prevención, detección y gestión de los riesgos que los ciberincidentes suponen para la información personal y los derechos de la ciudadanía",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
