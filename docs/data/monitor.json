@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:21:18.333801+00:00",
-  "total_items": 66,
+  "generated_at": "2026-12-16T09:28:52.167981+00:00",
+  "total_items": 67,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4380e1df-2fda-81fc-8b46-f39aaf699714",
+      "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+      "url": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+      "published": "2026-12-16",
+      "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit en Europe, le premier bilan est encourageant.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
     {
       "id": "4380e1df-2fda-816a-9af0-ff97af212adb",
       "title": "Kraftig ökning av personuppgiftsincidenter som beror på dataintrång",
