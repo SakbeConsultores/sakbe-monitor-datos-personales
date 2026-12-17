@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:45:39.629434+00:00",
-  "total_items": 69,
+  "generated_at": "2026-12-17T19:41:00.079688+00:00",
+  "total_items": 80,
   "regions": [
     "LatAm",
     "Europa"
@@ -331,6 +331,114 @@
   ],
   "items": [
     {
+      "id": "4390e1df-2fda-81c3-960d-e16639bcf270",
+      "title": "IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället",
+      "url": "https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/",
+      "published": "2026-12-17",
+      "summary": "Integritetsskyddsmyndigheten (IMY) vill att det tillsätts en utredning om förbud mot smarta glasögon i vissa delar av samhället. IMY:s uppfattning är att befintlig lagstiftning inte räcker för att hantera de integritetsrisker som smarta glasögon och liknande bärbar teknik medför.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "4390e1df-2fda-81d6-ad0d-e8e5c35529f0",
+      "title": "AP: veel meer datalekken door cyberaanvallen",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen",
+      "published": "2026-12-17",
+      "summary": "Het aantal datalekken door cyberaanvallen neemt razendsnel toe. De Autoriteit Persoonsgegevens (AP) ziet in de datalekmeldingen aanwijzingen dat deze cyberaanvallen met behulp van artificiële intelligentie (AI) zijn uitgevoerd. Daardoor vinden cyberaanvallen sneller en op grotere schaal plaats dan voorheen. Vorig jaar registreerde de AP bijna 2.500 datalekken door cyberaanvallen. De AP telt nu in één week alleen al meer dan 500 datalekken door cyberaanvallen. De AP roept organisaties op maatregelen te nemen en geeft hiervoor adviezen.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "4390e1df-2fda-81c1-8ec1-c50e8ac3227b",
+      "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
+      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
+      "published": "2026-12-17",
+      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 17 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "4390e1df-2fda-815c-83cb-ccbb92064ccd",
+      "title": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional",
+      "published": "2026-12-17",
+      "summary": "La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional AEPD Jue, 17/12/2026 La Red pasa a denominarse Red Iberoamericana de Protección de Datos e Inteligencia Artificial (RIPD-IA) a propuesta de la Agencia Española de Protección de Datos, que ostenta la Secretaría Permanente, reforzando su posicionamiento ante los retos que plantea esta tecnología La AEPD liderará junto con Brasil un nuevo grupo de trabajo sobre experimentación regulatoria, sandboxes y espacios de innovación, con especial atención a la inteligencia artificial Quito (Ecuador) acogerá en 2027 el próximo Encuentro Iberoamericano, iniciando una nueva etapa caracterizada por la itinerancia de las reuniones anuales",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
+    {
+      "id": "4390e1df-2fda-8196-bcf6-d87737147854",
+      "title": "EDPB usvojio mišljenje o primjeni članka 10. GDPR-a i odobrio novi Europski pečat za zaštitu podataka",
+      "url": "https://azop.hr/edpb-usvojio-misljenje-o-clanku-10-gdpr-a-i-odobrio-novi-europski-pecat-za-zastitu-podataka/",
+      "published": "2026-12-17",
+      "summary": "Bruxelles, 16. prosinca &#8211; na posljednjoj plenarnoj sjednici Europskog odbora za zaštitu podataka, koju je vodio potpredsjednik EDPB-a i ravnatelj Agencije Zdravko Vukić, usvojeno je Mišljenje o obradi osobnih podataka prema članku 10. GDPR-a. Mišljenje je usvojeno nakon što je švedsko nadzorno tijelo uputilo Odboru zahtjev na temelju članka 64. stavka 2. GDPR-a. Ta odredba [&#8230;] Objava EDPB usvojio mišljenje o primjeni članka 10. GDPR-a i odobrio novi Europski pečat za zaštitu podataka pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
+    {
+      "id": "4390e1df-2fda-81e6-89fa-f916e8f20b59",
+      "title": "Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en",
+      "published": "2026-12-17",
+      "summary": "Background information Date of final decision: 10/02/2026 National case Controller: Lumus Foundation Legal references: Article 33 (Notification of a personal data breach to the supervisory authority), Article 34 (Communication of a personal data breach to the data subject), Article 37 (Designation of the data protection officer), Article 38 (Position of the data protection officer) Decision: Administrative fine, Keywords: Data protection officer, Personal data breaches Summary of the Decision Origin of the case The Polish Data Protection Authority (DPA) initiated administrative proceedings ex officio following information received from local government authorities concerning potential irregularities in the processing of personal data by the Lumus Foundation. The authorities had received documents submitted by the Foundation as part of its applications for authorisation to provide free legal aid. These documents contained non-anonymised personal data of legal aid beneficiaries and the Foundation’s contractors. During the proceedings, the DPA established that the disclosure of such extensive personal data was not required under the applicable legislation and was therefore excessive. The unauthorised disclosure affected 29 individuals, including 25 legal aid beneficiaries and four contractors, and involved identification data, contact details and sensitive information concerning beneficiaries’ personal, legal and health circumstances. Key Findings The Polish DPA identified several GDPR infringements by the Lumus Foundation: Failure to notify a personal data breach to the supervisory authority within 72 hours, contrary to Article 33(1) GDPR. Failure to communicate the breach to affected individuals without undue delay, contrary to Article 34(1) GDPR. The controller incorrectly assessed the risks associated with the unauthorised disclosure of personal data, including special categories of data. Conflict of interest involving the Data Protection Officer (DPO), whose role ",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
+    {
+      "id": "4390e1df-2fda-81f1-a6b9-efdc4fc07046",
+      "title": "Polish DPA fines food delivery platform Glovo EUR 1 404 000",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en",
+      "published": "2026-12-17",
+      "summary": "Background information Date of final decision: 19/02/2026 National case Controller: Restaurant Partner Polska Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 6 (Lawfulness of processing) Decision: Administrative fine, Compliance order Keywords: Controller/processor, Fines, Basic principles, Legal basis Summary of the Decision Origin of the case The case followed the Polish Data Protection Authority (DPA) inspection of the way in which the data of users of the mobile application ‘Glovo – delivery of food and other’ were processed. The DPA examined the legal bases, the purposes and the scope of the processing of the application users’ data. Key Findings As established by the DPA, in situations of suspected fraud, the company provided for additional verification and required the submission of a scan or photo of an identity document, including in cases where a courier delivering the parcel reported an attempted theft of the order by the customer, the use of counterfeit money, or discrepancies between the payment card details and the user’s data. The same applied when the courier suspected that the shipment might contain illegal substances. The company referred to Article 6 (1)(f) GDPR as the legal basis i.e. processing is necessary for the purposes of the legitimate interest pursued by the controller, i.e. in this case the verification of the identity of the person suspected of fraud. It also argued that requests for a document were exceptional and that the processing was preceded by a data protection impact assessment and a balancing test. The Polish DPA rejected that line of argument. It stressed that the processing of personal data requires one of the conditions of Article 6 (1) GDPR to be fulfilled. In the view of the DPA, the company’s reliance on the ‘legitimate interest of the controller’ was insufficient in the light of the wide range of personal data that it processed including data of the identity documents. Decis",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
+    {
+      "id": "4390e1df-2fda-815d-8637-d136608b22bb",
+      "title": "Polish DPA fines housing community EUR 1 155 for failing to notify data breach",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en",
+      "published": "2026-12-17",
+      "summary": "Background information Date of final decision: 07/04/2026 National case Controller: Housing community Legal Reference: Article 33 (Notification of a personal data breach to the supervisory authority) Decision: Administrative fine Keywords: Controller/processor, Fines Summary of the Decision Origin of the case The case concerned a personal data breach involving the unauthorised disclosure of a housing community member’s personal data contained in a notice of settlement of residential premises fees. The disclosure occurred in the context of the performance of a property management agreement between the housing community and a property management company. Key Findings The Polish Data Protection Authortity (DPA) found that the unjustified disclosure of a housing community member’s personal data to an unauthorised person constituted a personal data breach and that the Polish Act on Ownership of Premises did not authorise such disclosure. It emphasised that neither the fact that the breach concerned a single individual nor the nature of the data disclosed justified disregarding the obligation to conduct a thorough assessment of the risk to the rights and freedoms of natural persons. The Authority further stressed that the potential adverse consequences of a breach do not need to materialise for the notification obligation under Article 33(1) GDPR to arise. Consequently, an administrative fine was imposed on the housing community for failing to notify the DPA of the personal data breach without undue delay and, where feasible, within 72 hours of becoming aware of it. Decision The President of the DPA has imposed on the housing community an administrative fine of EUR 1 155 for infringement of Article 33(1) GDPR. For further information: Press release Decision in Polish",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
+    {
+      "id": "4390e1df-2fda-812c-abe4-fdd1fc12c54b",
+      "title": "Polish DPA fines courier company EUR 2 728 232 for GDPR breach",
+      "url": "https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en",
+      "published": "2026-12-17",
+      "summary": "Background information Date of final decision: 05/02/2026 National case Controller: DPD Poland Ltd. Legal References: Article 5 (Principles relating to processing of personal data), Article 28 (Processor), Article 29 (Processing under the authority of the controller and processor), Article 32 (Security of processing) Decision: Administrative fine keywords: Controller/processor, Fines, Basic principles, Accountability Summary of the Decision Origin of the case The Polish Data Protection Authority (DPA) initiated administrative proceedings ex officio, following an inspection conducted at the company's registered office. The inspection focused on the processing of personal data in connection with the provision of courier services. Key Findings The Polish DPA found serious infringements of the GDPR, including: Failure to conclude data processing agreements with external carriers involved in processing personal data during parcel transportation, loading and unloading. Failure to ensure proper authorisation of persons processing personal data. Automatically generated authorisations, issued upon completion of a data protection knowledge test, could not be considered valid authorisations granted by the controller. Failure to implement internal data protection policies concerning the granting of authorisations, contrary to the requirements of Article 24(2) GDPR. Decision The President of the DPA has imposed on DPD Poland Ltd. an administrative fine of EUR 1 488 126 for infringement of Articles 5(1)(a) and 28 (3) GDPR and an administrative fine of EUR 1 240 106 for infringement of Articles 5(1)(f), 5(2), 29 and 32(1)(4) GDPR. For further information: Press release Decision in Polish",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
+    {
       "id": "4380e1df-2fda-81a9-a393-e6277674b7eb",
       "title": "EDPB klargör vad som räknas som brottsuppgifter",
       "url": "https://www.imy.se/nyheter/edpb-klargor-vad-som-raknas-som-brottsuppgifter/",
@@ -437,6 +545,18 @@
       "country": "ES",
       "type": "Noticias",
       "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
+    {
+      "id": "4390e1df-2fda-81c3-95d1-d1aecaf3a0d1",
+      "title": "Diez años de CoST Panamá: avances y desafíos para una infraestructura pública más transparente",
+      "url": "https://antai.gob.pa/diez-anos-de-cost-panama-avances-y-desafios-para-una-infraestructura-publica-mas-transparente/",
+      "published": "2026-12-14",
+      "summary": "Tiempo de lectura: 4 minutos Panamá, 14 de diciembre de 2026. En el marco de la conmemoración de los 10 años de CoST Panamá, la directora general de la Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), Sheyla Castillo de Arias, participó en el encuentro“Construyendo con integridad: Diálogo público-privado sobre la contratación de infraestructura”, un espacio de reflexión [&#8230;]",
+      "regulator": "ANTAI",
+      "region": "LatAm",
+      "country": "PA",
+      "type": "Noticias",
+      "feed_url": "https://antai.gob.pa/feed/"
     },
     {
       "id": "4370e1df-2fda-811b-a7da-f037f251fcc9",
@@ -581,6 +701,18 @@
       "country": "FR",
       "type": "Noticias",
       "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "4390e1df-2fda-81b6-b246-dab6bbbc8943",
+      "title": "Dos Años de Gestión «Día Internacional contra la Corrupción (9 de Diciembre) 2026",
+      "url": "https://antai.gob.pa/dos-anos-de-gestion-dia-internacional-contra-la-corrupcion-9-de-diciembre-2026/",
+      "published": "2026-12-09",
+      "summary": "Tiempo de lectura: &#60; 1 minuto Combatir la corrupción requiere compromiso, acciones y resultados. En el Día Internacional contra la Corrupción, desde ANTAI compartimos parte de los avances alcanzados durante estos dos años de gestión, bajo el liderazgo de nuestra directora general, Sheyla Castillo de Arias. Seguimos trabajando por una administración pública más íntegra, transparente y comprometida con la ciudadanía.",
+      "regulator": "ANTAI",
+      "region": "LatAm",
+      "country": "PA",
+      "type": "Noticias",
+      "feed_url": "https://antai.gob.pa/feed/"
     },
     {
       "id": "4380e1df-2fda-816c-82d2-e20a6dba7b2c",
