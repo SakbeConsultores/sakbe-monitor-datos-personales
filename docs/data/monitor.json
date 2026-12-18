@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T00:24:22.488374+00:00",
-  "total_items": 80,
+  "generated_at": "2026-12-18T19:41:31.869218+00:00",
+  "total_items": 87,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,90 @@
     }
   ],
   "items": [
+    {
+      "id": "43a0e1df-2fda-8158-ae30-f7398a447531",
+      "title": "EDPB přijal stanovisko ke zpracování osobních údajů o trestných činech a schválil kritéria pro vydávání osvědčení francouzského dozorového úřadu",
+      "url": "https://uoou.gov.cz/novinky/vse/edpb-prijal-stanovisko-ke-zpracovani-osobnich-udaju-o-trestnych-cinech-a-schvalil-kriteria-pro-vydavani-osvedceni-francouzskeho-uradu-pro-ochranu-osobnich-udaju",
+      "published": "2026-12-18",
+      "summary": "Na svém posledním plenárním zasedání přijal Sbor stanovisko k článku 10 GDPR v návaznosti na žádost švédského úřadu pro ochranu osobních údajů, předloženou Sboru podle čl. 64 odst. 2 GDPR.",
+      "regulator": "ÚOOÚ (CZ)",
+      "region": "Europa",
+      "country": "CZ",
+      "type": "Noticias",
+      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
+    },
+    {
+      "id": "43a0e1df-2fda-81ee-a4d4-c9c7123e8e24",
+      "title": "Verksamheter behöver påskynda övergången till kvantsäkra lösningar",
+      "url": "https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/",
+      "published": "2026-12-18",
+      "summary": "Utvecklingen inom AI och kvantteknik innebär att dagens kryptering inte längre kan garantera ett långsiktigt skydd. Integritetsskyddsmyndigheten (IMY) uppmanar nu verksamheter som har omfattande eller känslig personuppgiftsbehandling att påskynda övergången till kvantsäker kryptering och att övergå till sådana lösningar senast under 2030.",
+      "regulator": "IMY",
+      "region": "Europa",
+      "country": "SE",
+      "type": "Noticias",
+      "feed_url": "https://www.imy.se/nyheter/rss"
+    },
+    {
+      "id": "43a0e1df-2fda-81c8-bee0-d7c850f9d0dd",
+      "title": "AP wil Europese aanpak van verboden AI-uitkleedapps",
+      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps",
+      "published": "2026-12-18",
+      "summary": "Er geldt al een Europees verbod, maar AI-uitkleedapps zijn nog steeds op grote schaal beschikbaar. Dat blijkt uit de eerste melding die de Autoriteit Persoonsgegevens (AP) heeft ontvangen sinds het verbod op 2 december 2026 is ingegaan. De melding gaat over 19 websites en 8 AI-modellen waarmee mensen seksueel beeldmateriaal van anderen kunnen maken zonder hun toestemming. De AP neemt het signaal zeer serieus en gaat met andere Europese toezichthouders en het Europese AI-bureau (AI Office) werken aan een gezamenlijke aanpak van deze mogelijk verboden AI-toepassingen.",
+      "regulator": "AP",
+      "region": "Europa",
+      "country": "NL",
+      "type": "Noticias",
+      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
+    },
+    {
+      "id": "43a0e1df-2fda-8129-b291-f9f577450059",
+      "title": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal",
+      "url": "https://idpc.org.mt/news-latest/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french-dpa-gdpr-processor-certification-criteria-as-european-data-protection-seal/",
+      "published": "2026-12-18",
+      "summary": "EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal &#160; 18 December 2026 During its latest plenary, the European Data Protection Board (EDPB) adopted an Opinion on Art.10 GDPR following an Art. 64(2) GDPR request to the Board by the [&#8230;] The post EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal appeared first on IDPC .",
+      "regulator": "IDPC",
+      "region": "Europa",
+      "country": "MT",
+      "type": "Noticias",
+      "feed_url": "https://idpc.org.mt/feed/"
+    },
+    {
+      "id": "43a0e1df-2fda-817a-8d87-cbc06abee2db",
+      "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "url": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+      "published": "2026-12-18",
+      "summary": "Les 15 et 16 décembre 2026, le Comité européen de la protection des données (CEPD) a adopté un avis sur l’article&nbsp;10 du RGPD à la suite d’une demande adressée au CEPD par l’autorité suédoise et a approuvé les critères de certification «&nbsp;sous-traitant&nbsp;» élaborés par la CNIL en tant que label européen de protection des données.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "43a0e1df-2fda-8162-918c-e3bf6a81f0ad",
+      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "url": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+      "published": "2026-12-18",
+      "summary": "La CNIL vous propose de décrypter un sujet ou une actualité en lien avec la protection des données à travers&nbsp;une série de webinaires. Retrouvez ce nouvel épisode consacré à la procédure de sanction simplifiée.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "43a0e1df-2fda-813b-b59f-c69adf807d09",
+      "title": "End of year message from EDPB Chair Anu Talus",
+      "url": "https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en",
+      "published": "2026-12-18",
+      "summary": "When I look back on the year that has just gone by, the first thing that comes to mind is how the interplay between digital innovation and fundamental rights has grown ever more critical. The rapid evolution of technology, coupled with geopolitical changes, underscores the need to uphold data protection as a pillar of trust in our interconnected world. Against this backdrop, the European Data Protection Board (EDPB) believes that competitiveness, innovation and fundamental rights are intrinsically linked. This is why we’ve continued our important work to ensure the General Data Protection Regulation (GDPR) achieves its full potential. Building on the direction set out by our Helsinki statement, we’ve focused on making GDPR compliance easier for small businesses, creating practical tools and providing clear, timely, concise guidance for day-to-day use. As the body bringing all data protection authorities together in Europe, we’ve strengthened consistent enforcement of rules, particularly in cross-border cases. Over the past year, we’ve issued guidance on the data protection implications of many of the big issues currently shaping the current digital landscape – from web scraping in the context of generative AI, and anonymisation, to smart glasses, blockchain technologies, scientific research and more. This year, the EU’s General Court also confirmed for the first time the EDPB’s competence to order, in specific circumstances, pan-European measures to ensure consistent application of the GDPR. It did so when it rejected Meta Platforms Ireland’s bid to overturn an EDPB 2023 urgent decision regarding the processing of Facebook and Instagram users’ personal data. Equally significant was the fact that the Court confirmed the EDPB’s analysis that Meta could not rely on the legal bases of contract or legitimate interests to serve behavioural advertising. A big thank you to all who contributed to all this work over the past year. This gives us real momentum going into the ye",
+      "regulator": "EDPB",
+      "region": "Europa",
+      "country": "UE",
+      "type": "Noticias",
+      "feed_url": "https://www.edpb.europa.eu/feed/news_en"
+    },
     {
       "id": "4390e1df-2fda-81c3-960d-e16639bcf270",
       "title": "IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället",
