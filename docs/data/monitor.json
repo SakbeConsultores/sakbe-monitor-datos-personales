@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T23:49:55.770867+00:00",
-  "total_items": 87,
+  "generated_at": "2026-12-20T19:15:20.535772+00:00",
+  "total_items": 82,
   "regions": [
     "LatAm",
     "Europa"
@@ -1037,66 +1037,6 @@
       "country": "MT",
       "type": "Noticias",
       "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "4290e1df-2fda-8113-a329-d9b3a56be2e0",
-      "title": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas",
-      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa",
-      "published": "2026-11-30",
-      "summary": "La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas AEPD Lun, 30/11/2026 El documento está dirigido a centros, docentes, alumnado, familias y Administraciones educativas Resuelve de forma clara las dudas más habituales del día a día escolar e incorpora novedades referentes a la inteligencia artificial, las plataformas educativas digitales, los datos biométricos o las grabaciones en el entorno escolar La guía ha incorporado las aportaciones realizadas por los delegados de protección de datos del ámbito educativo y entidades representativas del sector",
-      "regulator": "AEPD",
-      "region": "Europa",
-      "country": "ES",
-      "type": "Noticias",
-      "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4290e1df-2fda-81ee-a70e-fbf28ead56bc",
-      "title": "Úřad opět varuje před zálohovými fakturami",
-      "url": "https://uoou.gov.cz/novinky/vse/urad-opet-varuje-pred-zalohovymi-fakturami",
-      "published": "2026-11-30",
-      "summary": "Úřad pro ochranu osobních údajů řešil v roce 2026 opakované rozesílání e-mailových zpráv obsahující zálohové faktury na služby týkající se reklamy, marketingu a internetových prezentací, které si však příjemce nikdy neobjednal.",
-      "regulator": "ÚOOÚ (CZ)",
-      "region": "Europa",
-      "country": "CZ",
-      "type": "Noticias",
-      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
-    },
-    {
-      "id": "4290e1df-2fda-8185-9520-d675f74326bb",
-      "title": "Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen",
-      "published": "2026-11-30",
-      "summary": "Chatbots worden steeds vaker ingezet om klanten en burgers te helpen, maar de kwaliteit schiet vaak tekort. De Autoriteit Consument & Markt (ACM) en de Autoriteit Persoonsgegevens (AP) publiceren daarom een eerste versie van een leidraad voor verantwoorde en effectieve inzet van chatbots voor klantcontact . Daarin staat centraal dat een chatbot mensen daadwerkelijk moet helpen en geen obstakel mag zijn.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "4290e1df-2fda-813a-a7d9-d1b90a914c60",
-      "title": "Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave – 8.12.2026.",
-      "url": "https://azop.hr/edukacija-o-osnovama-gdpr-a-u-suradnji-s-drzavnom-skolom-javne-uprave-8-12-2026/",
-      "published": "2026-11-30",
-      "summary": "Agencija za zaštitu osobnih podataka u utorak, 8.12.2026. organizira online edukaciju u suradnji s Državnom školom za javnu upravu (DŠJU) o osnovama GDPR-a za tijela javne vlasti pod nazivom: “Zaštita osobnih podataka – GDPR“. Većina upita voditelja obrade i dalje dolazi iz javnog sektora, koji najčešće traže mišljenja u vezi određivanja odgovarajuće pravne osnove za [&#8230;] Objava Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave &#8211; 8.12.2026. pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
-      "regulator": "AZOP",
-      "region": "Europa",
-      "country": "HR",
-      "type": "Noticias",
-      "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "4290e1df-2fda-815a-9b81-fc3b5bcbf696",
-      "title": "AZOP održao predavanja o zaštiti osobnih podataka i digitalizaciji ukrajinskoj delegaciji",
-      "url": "https://azop.hr/azop-odrzao-predavanja-ukrajinskoj-delegaciji-o-zastiti-osobnih-podataka-i-digitalizaciji/",
-      "published": "2026-11-30",
-      "summary": "Predstavnici Agencije za zaštitu osobnih podataka u prostorijama Ministarstva vanjskih i europskih poslova, u petak 27. studenoga 2026., održali su predavanja za ukrajinske službenike Tajništva ukrajinskog parlamentarnog povjerenika za ljudska prava, u okviru njihova studijskog posjeta Zagrebu. Tijekom posljednjeg dana službenog programa ukrajinskoj delegaciji uvodno se obratio ravnatelj Agencije i potpredsjednik EDPB-a Zdravko Vukić koji [&#8230;] Objava AZOP održao predavanja o zaštiti osobnih podataka i digitalizaciji ukrajinskoj delegaciji pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
-      "regulator": "AZOP",
-      "region": "Europa",
-      "country": "HR",
-      "type": "Noticias",
-      "feed_url": "https://azop.hr/feed/"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
