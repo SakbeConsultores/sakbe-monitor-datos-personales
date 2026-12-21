@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:15:20.535772+00:00",
-  "total_items": 82,
+  "generated_at": "2026-12-21T00:20:56.466667+00:00",
+  "total_items": 83,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "43d0e1df-2fda-817d-9bf6-eaf260059040",
+      "title": "La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos",
+      "published": "2026-12-18",
+      "summary": "La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos AEPD Vie, 18/12/2026 La iniciativa forma parte del programa de formación para jueces ‘Datos personales: uso, protección y responsabilidad. Desarrollos legislativos y jurisprudencia’, celebrado con el apoyo del Consejo de Europa y de la Organización para la Seguridad y la Cooperación en Europa",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
     {
       "id": "43a0e1df-2fda-8158-ae30-f7398a447531",
       "title": "EDPB přijal stanovisko ke zpracování osobních údajů o trestných činech a schválil kritéria pro vydávání osvědčení francouzského dozorového úřadu",
