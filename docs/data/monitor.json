@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T00:20:56.466667+00:00",
-  "total_items": 83,
+  "generated_at": "2026-12-21T22:30:58.199795+00:00",
+  "total_items": 87,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,54 @@
     }
   ],
   "items": [
+    {
+      "id": "43d0e1df-2fda-81fe-a4bd-cce8bdf2bce4",
+      "title": "EDPS clarifies when EU institutions may rely on derogations to transfer personal data outside the EU",
+      "url": "https://idpc.org.mt/news-latest/edps-clarifies-when-eu-institutions-may-rely-on-derogations-to-transfer-personal-data-outside-the-eu/",
+      "published": "2026-12-21",
+      "summary": "EDPS clarifies when EU institutions may rely on derogations to transfer personal data outside the EU &#160; 21 December 2026 The European Data Protection Supervisor (EDPS) has published its Supervisory guidance on the use of derogations for transfers by EU institutions, bodies, offices and agencies (EUIs) under Article 50 of Regulation (EU) 2018/1725, the data [&#8230;] The post EDPS clarifies when EU institutions may rely on derogations to transfer personal data outside the EU appeared first on IDPC .",
+      "regulator": "IDPC",
+      "region": "Europa",
+      "country": "MT",
+      "type": "Noticias",
+      "feed_url": "https://idpc.org.mt/feed/"
+    },
+    {
+      "id": "43d0e1df-2fda-8177-8afa-f9349516effd",
+      "title": "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun",
+      "url": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+      "published": "2026-12-21",
+      "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+      "regulator": "CNIL",
+      "region": "Europa",
+      "country": "FR",
+      "type": "Noticias",
+      "feed_url": "https://www.cnil.fr/fr/rss.xml"
+    },
+    {
+      "id": "43d0e1df-2fda-811c-938e-f6bae0b8b5af",
+      "title": "La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia",
+      "published": "2026-12-21",
+      "summary": "La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’ AEPD Lun, 21/12/2026 La jornada tendrá lugar el 28 de enero en Valencia con motivo del Día Internacional de la Protección de Datos Durante la misma se abordarán temas como la inteligencia artificial, la ciberseguridad y los nuevos retos de la privacidad Consulta el programa y cómo inscribirte",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
+    {
+      "id": "43d0e1df-2fda-8186-b319-ef828941ad27",
+      "title": "La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los",
+      "published": "2026-12-21",
+      "summary": "La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques AEPD Lun, 21/12/2026 El documento incluye ocho medidas para los responsables de las organizaciones, recursos frente a la inteligencia artificial ofensiva y recomendaciones para la ciudadanía Este año la Agencia ha recibido más de 8.800 notificaciones de brechas de datos personales frente a las 2.765 registradas durante 2025 Sufrir un ciberataque no supone por sí mismo haber incumplido la normativa: lo determinante es la adecuación de las medidas adoptadas y la diligencia en la gestión del incidente Acceso al documento",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
     {
       "id": "43d0e1df-2fda-817d-9bf6-eaf260059040",
       "title": "La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos",
