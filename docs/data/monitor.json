@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T22:30:58.199795+00:00",
-  "total_items": 87,
+  "generated_at": "2026-12-22T02:38:08.093420+00:00",
+  "total_items": 86,
   "regions": [
     "LatAm",
     "Europa"
@@ -1085,18 +1085,6 @@
       "country": "HR",
       "type": "Noticias",
       "feed_url": "https://azop.hr/feed/"
-    },
-    {
-      "id": "42a0e1df-2fda-8164-bf60-f31cbc73efa3",
-      "title": "Konferenza MITA 2026: Data Sovereignty and Public Administration",
-      "url": "https://idpc.org.mt/news-latest/konferenza-mita-2026-data-sovereignty-and-public-administration/",
-      "published": "2026-12-02",
-      "summary": "Konferenza MITA 2026: Data Sovereignty and Public Administration &#160; 02 December 2026 Marco Fagnano, Senior Legal Counsel and AI Regulatory contact point at the Office of the Information and Data Protection Commissioner (IDPC), recently participated in a panel discussion on data sovereignty at Konferenza MITA 2026. The panel was moderated by Joseph Tedesco, Chief Information [&#8230;] The post Konferenza MITA 2026: Data Sovereignty and Public Administration appeared first on IDPC .",
-      "regulator": "IDPC",
-      "region": "Europa",
-      "country": "MT",
-      "type": "Noticias",
-      "feed_url": "https://idpc.org.mt/feed/"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
