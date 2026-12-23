@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:14:43.524664+00:00",
-  "total_items": 80,
+  "generated_at": "2026-12-23T20:35:27.525574+00:00",
+  "total_items": 81,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "43f0e1df-2fda-81a0-bd3d-f49357229797",
+      "title": "Sretni i sigurni blagdani: zaštitite svoje osobne podatke!",
+      "url": "https://azop.hr/stitite-svoje-osobne-podatke-i-tijekom-blagdana/",
+      "published": "2026-12-23",
+      "summary": "Pred nama su dani mira, veselja, druženja i darivanja. U božićno vrijeme često smo opušteniji, želimo podijeliti lijepe trenutke s obitelji i prijateljima, razveseliti svoje bližnje i uživati u blagdanskoj atmosferi. Pritom sve više aktivnosti obavljamo u digitalnom okruženju, od kupovine poklona i slanja čestitki do objavljivanja fotografija i dijeljenja osobnih trenutaka na društvenim mrežama. [&#8230;] Objava Sretni i sigurni blagdani: zaštitite svoje osobne podatke! pojavila se prvi puta na Agencija za zaštitu osobnih podataka .",
+      "regulator": "AZOP",
+      "region": "Europa",
+      "country": "HR",
+      "type": "Noticias",
+      "feed_url": "https://azop.hr/feed/"
+    },
     {
       "id": "43d0e1df-2fda-81fe-a4bd-cce8bdf2bce4",
       "title": "EDPS clarifies when EU institutions may rely on derogations to transfer personal data outside the EU",
