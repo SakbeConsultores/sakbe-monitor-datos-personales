@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T19:22:54.702292+00:00",
-  "total_items": 77,
+  "generated_at": "2026-12-27T00:34:28.572758+00:00",
+  "total_items": 76,
   "regions": [
     "LatAm",
     "Europa"
@@ -965,18 +965,6 @@
       "country": "FR",
       "type": "Noticias",
       "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4300e1df-2fda-8142-88d7-ff45dd6d3c4f",
-      "title": "AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt",
-      "published": "2026-12-07",
-      "summary": "De ontwikkeling en het gebruik van artificiële intelligentie (AI) gaan veel sneller dan verwacht. Dat biedt grote maatschappelijke en economische kansen. Maar niet iedereen is in staat die kansen in gelijke mate te benutten. De samenleving is hier onvoldoende op voorbereid en AI dreigt bestaande maatschappelijke verschillen in hoog tempo te vergroten.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
