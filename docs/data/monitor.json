@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T19:38:20.539731+00:00",
-  "total_items": 76,
+  "generated_at": "2026-12-28T00:54:37.052226+00:00",
+  "total_items": 71,
   "regions": [
     "LatAm",
     "Europa"
@@ -905,66 +905,6 @@
       "country": "MT",
       "type": "Noticias",
       "feed_url": "https://idpc.org.mt/feed/"
-    },
-    {
-      "id": "4380e1df-2fda-8111-8b3b-c4fdcb4622e9",
-      "title": "Madres de nuestra institución reciben homenaje en su día",
-      "url": "https://antai.gob.pa/madres-de-nuestra-institucion-reciben-homenaje-en-su-dia/",
-      "published": "2026-12-08",
-      "summary": "Tiempo de lectura: 3 minutos Panamá, 8 de diciembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI) celebró el Día de las Madres con un emotivo agasajo dedicado a las colaboradoras de la institución, en reconocimiento a su entrega, fortaleza y dedicación. La actividad contó con la participación de la directora general de ANTAI, Sheyla [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
-    },
-    {
-      "id": "4310e1df-2fda-81ee-8b4f-f6f9c5045402",
-      "title": "Ústavní soud potvrdil názor Úřadu, že stížnost podle GDPR nezakládá právo na uložení pokuty",
-      "url": "https://uoou.gov.cz/novinky/vse/ustavni-soud-potvrdil-nazor-uradu-ze-stiznost-podle-gdpr-nezaklada-pravo-na-ulozeni-pokuty",
-      "published": "2026-12-08",
-      "summary": "Řízení o přestupku je samostatným řízením a rozhodnutí v něm není rozhodnutím o stížnosti podle čl. 77 GDPR. Tento závěr potvrdil Ústavní soud v nálezu vyhlášeném 1. prosince 2026.",
-      "regulator": "ÚOOÚ (CZ)",
-      "region": "Europa",
-      "country": "CZ",
-      "type": "Noticias",
-      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
-    },
-    {
-      "id": "4310e1df-2fda-8130-8eeb-fecfa086d689",
-      "title": "Ústavní soud potvrdil názor Úřadu, že stížnost podle GDPR nezakládá právo na uložení pokuty",
-      "url": "https://uoou.gov.cz/ustavni-soud-potvrdil-nazor-uradu-ze-stiznost-podle-gdpr-nezaklada-pravo-na-ulozeni-pokuty-1",
-      "published": "2026-12-08",
-      "summary": "Praha, 8. 12. 2026 – Řízení o přestupku je samostatným řízením a rozhodnutí v něm není rozhodnutím o stížnosti podle čl. 77 GDPR. Tento závěr potvrdil Ústavní soud v nálezu vyhlášeném 1. prosince 2026.",
-      "regulator": "ÚOOÚ (CZ)",
-      "region": "Europa",
-      "country": "CZ",
-      "type": "Noticias",
-      "feed_url": "https://uoou.gov.cz/feed/cs-rss.xml"
-    },
-    {
-      "id": "4310e1df-2fda-81fa-ab63-ef55ea1f7c88",
-      "title": "IMY godkänner bindande företagsbestämmelser (BCR) för Optimizely-koncernen",
-      "url": "https://www.imy.se/nyheter/imy-godkanner-bindande-foretagsbestammelser-bcr-for-optimizely-koncernen/",
-      "published": "2026-12-08",
-      "summary": "Integritetsskyddsmyndigheten (IMY) har godkänt bindande företagsbestämmelser (BCR) för Optimizely-koncernen. Optimizely kan nu föra över personuppgifter till koncernbolag utanför EU med stöd av dessa.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4310e1df-2fda-8126-802d-de73f27fc619",
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "url": "https://www.cnil.fr/fr/paname",
-      "published": "2026-12-08",
-      "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7&nbsp;décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
