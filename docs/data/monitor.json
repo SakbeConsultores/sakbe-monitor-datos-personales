@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T03:38:18.596224+00:00",
-  "total_items": 67,
+  "generated_at": "2026-12-29T21:49:28.607103+00:00",
+  "total_items": 68,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,18 @@
     }
   ],
   "items": [
+    {
+      "id": "4450e1df-2fda-81ba-8298-d1cf0ace3126",
+      "title": "La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos",
+      "url": "https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones",
+      "published": "2026-12-29",
+      "summary": "La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos AEPD Mar, 29/12/2026 Las resoluciones son provisionales, pueden recurrirse y solo producen efectos en Países Bajos El CEPD ya había fijado criterios claros: las empresas que fabrican las gafas o prestan sus servicios responden de sus tratamientos de datos y no pueden descargar sus obligaciones en quien las lleva puestas La AEPD puede actuar en España ante usos profesionales o fuera del ámbito doméstico, pero no puede prohibir la venta de un producto ni dirigir la supervisión de empresas con establecimiento principal en otro Estado de la UE Para valorar el cumplimiento hay que distinguir entre usuarios, fabricantes, proveedores, organizaciones y las personas captadas, y atender a lo que se hace con las imágenes y los sonidos después de captarlos, en especial con IA",
+      "regulator": "AEPD",
+      "region": "Europa",
+      "country": "ES",
+      "type": "Noticias",
+      "feed_url": "https://www.aepd.es/noticias/feed.xml"
+    },
     {
       "id": "43f0e1df-2fda-81a0-bd3d-f49357229797",
       "title": "Sretni i sigurni blagdani: zaštitite svoje osobne podatke!",
