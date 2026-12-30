@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T21:49:28.607103+00:00",
-  "total_items": 68,
+  "generated_at": "2026-12-30T01:50:42.182931+00:00",
+  "total_items": 62,
   "regions": [
     "LatAm",
     "Europa"
@@ -797,78 +797,6 @@
       "country": "ES",
       "type": "Noticias",
       "feed_url": "https://www.aepd.es/noticias/feed.xml"
-    },
-    {
-      "id": "4380e1df-2fda-8195-92ff-fc9e57d868ab",
-      "title": "ANTAI hace un llamado a fortalecer la ciberseguridad y la protección de los datos personales",
-      "url": "https://antai.gob.pa/antai-hace-un-llamado-a-fortalecer-la-ciberseguridad-y-la-proteccion-de-los-datos-personales/",
-      "published": "2026-12-10",
-      "summary": "Tiempo de lectura: 2 minutos Panamá, 10 de diciembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), en su calidad de Autoridad de Control y ente rector en materia de protección de datos personales, informa a las entidades públicas, empresas privadas y a la ciudadanía que, en los últimos meses, se ha observado un incremento [&#8230;]",
-      "regulator": "ANTAI",
-      "region": "LatAm",
-      "country": "PA",
-      "type": "Noticias",
-      "feed_url": "https://antai.gob.pa/feed/"
-    },
-    {
-      "id": "4330e1df-2fda-81f1-8db4-c6380bf749e6",
-      "title": "Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria",
-      "published": "2026-12-10",
-      "summary": "Sinds afgelopen november doen 23 organisaties alvast ervaring op met de grondrechtenbeoordeling voor AI-systemen (FRIA). Vanwege de grote belangstelling heeft de Autoriteit Persoonsgegevens (AP) het aantal deelnemers meer dan verdubbeld. Tijdens de pilot, die loopt tot en met maart 2027, doen organisaties en toezichthouders samen praktijkervaring op met deze nieuwe verplichting uit de AI-verordening en het bijbehorende Europese rapportageformulier. De AP publiceert nu de eerste voortgangsrapportage over de FRIA-pilot.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "4330e1df-2fda-81e0-8020-ef8199fe4c40",
-      "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
-      "url": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
-      "published": "2026-12-10",
-      "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
-    },
-    {
-      "id": "4320e1df-2fda-813f-af61-dedbb2d314c4",
-      "title": "Ny rapport: IMY vägleder för säker användning av modellagnostisk AI",
-      "url": "https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/",
-      "published": "2026-12-10",
-      "summary": "Integritetsskyddsmyndigheten (IMY) ger vägledning om AI-tjänster som erbjuder flera modeller, så kallad modellagnostisk AI. Saken har undersökts i ett pilotprojekt tillsammans med Lidköpings kommun och AI-bolaget Intric.",
-      "regulator": "IMY",
-      "region": "Europa",
-      "country": "SE",
-      "type": "Noticias",
-      "feed_url": "https://www.imy.se/nyheter/rss"
-    },
-    {
-      "id": "4320e1df-2fda-81fa-acd8-cb52365a503c",
-      "title": "AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen",
-      "url": "https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen",
-      "published": "2026-12-10",
-      "summary": "Van alle klachten die de Autoriteit Persoonsgegevens (AP) jaarlijks krijgt, gaan er ongeveer tweeduizend over organisaties die privacyrechten van mensen schenden. Mensen trekken vooral aan de bel bij de AP wanneer organisaties geen gehoor geven aan het verzoek om hun eigen gegevens in te zien. Dat blijkt uit onderzoek van de AP.",
-      "regulator": "AP",
-      "region": "Europa",
-      "country": "NL",
-      "type": "Noticias",
-      "feed_url": "https://autoriteitpersoonsgegevens.nl/feed/article/rss.xml"
-    },
-    {
-      "id": "4320e1df-2fda-8140-91d5-c4af320d4131",
-      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
-      "url": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
-      "published": "2026-12-10",
-      "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
-      "regulator": "CNIL",
-      "region": "Europa",
-      "country": "FR",
-      "type": "Noticias",
-      "feed_url": "https://www.cnil.fr/fr/rss.xml"
     },
     {
       "id": "4360e1df-2fda-816b-ab7f-f863c40a3cac",
