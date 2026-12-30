@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T01:50:42.182931+00:00",
-  "total_items": 62,
+  "generated_at": "2026-12-30T21:15:03.345182+00:00",
+  "total_items": 64,
   "regions": [
     "LatAm",
     "Europa"
@@ -330,6 +330,30 @@
     }
   ],
   "items": [
+    {
+      "id": "4460e1df-2fda-8171-80d3-fcf989699bac",
+      "title": "COMUNICADO",
+      "url": "https://antai.gob.pa/comunicado-29-12-2026/",
+      "published": "2026-12-29",
+      "summary": "Tiempo de lectura: &#60; 1 minuto &#160; Panamá, 29 de diciembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), como ente rector en materia de conflicto de intereses, informa a todos los sujetos obligados por la Ley 316 de 18 de agosto de 2022, que regula las situaciones de conflicto de intereses en la función pública, [&#8230;]",
+      "regulator": "ANTAI",
+      "region": "LatAm",
+      "country": "PA",
+      "type": "Noticias",
+      "feed_url": "https://antai.gob.pa/feed/"
+    },
+    {
+      "id": "4460e1df-2fda-81af-b651-fdfb47df5f4a",
+      "title": "ANTAI aclara sus competencias legales y reafirma su compromiso con la Transparencia y el Acceso a la Información Pública",
+      "url": "https://antai.gob.pa/antai-aclara-sus-competencias-legales-y-reafirma-su-compromiso-con-la-transparencia-y-el-acceso-a-la-informacion-publica/",
+      "published": "2026-12-29",
+      "summary": "Tiempo de lectura: 2 minutos Panamá, 29 de diciembre de 2026. La Autoridad Nacional de Transparencia y Acceso a la Información (ANTAI), ante las informaciones difundidas sobre el Nodo de Transparencia de la Defensoría del Pueblo, considera necesario precisar las competencias y responsabilidades institucionales en materia de transparencia pública. La Ley 33 de 25 de abril de 2013 atribuye a [&#8230;]",
+      "regulator": "ANTAI",
+      "region": "LatAm",
+      "country": "PA",
+      "type": "Noticias",
+      "feed_url": "https://antai.gob.pa/feed/"
+    },
     {
       "id": "4450e1df-2fda-81ba-8298-d1cf0ace3126",
       "title": "La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos",
